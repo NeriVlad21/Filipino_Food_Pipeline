@@ -1,0 +1,101 @@
+2026-03-17 21:34:38,479 [INFO] =======================================================
+2026-03-17 21:34:38,479 [INFO] SCRAPER — panlasangpinoy.com/categories/recipes/
+2026-03-17 21:34:38,480 [INFO] =======================================================
+2026-03-17 21:34:38,480 [INFO] Fetching recipe index pages...
+2026-03-17 21:34:39,141 [INFO]   Page 1: +12 links  (running total: 12)
+2026-03-17 21:34:41,265 [INFO]   Page 2: +12 links  (running total: 24)
+2026-03-17 21:34:42,766 [INFO] Collected 24 unique recipe links.
+
+2026-03-17 21:34:42,767 [INFO] [1/15] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 21:34:43,408 [INFO]   OK — 'Air Fryer Tilapia' | Scraped | 45mins | 8 ingredients
+2026-03-17 21:34:44,909 [INFO] [2/15] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 21:34:45,611 [INFO]   OK — 'Ginataang Bangus' | Scraped | 45mins | 12 ingredients
+2026-03-17 21:34:47,112 [INFO] [3/15] https://panlasangpinoy.com/seafood-aligue-pasta/
+2026-03-17 21:34:47,835 [INFO]   OK — 'Seafood Aligue Pasta' | Scraped | 45mins | 16 ingredients
+2026-03-17 21:34:49,336 [INFO] [4/15] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 21:34:50,068 [INFO]   OK — 'Asian Cucumber Salad' | Scraped | 45mins | 10 ingredients
+2026-03-17 21:34:51,569 [INFO] [5/15] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 21:34:52,306 [INFO]   OK — 'Fish Pochero (Filipino Fish and Vegetable Stew)' | Scraped | 45mins | 17 ingredients
+2026-03-17 21:34:53,807 [INFO] [6/15] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 21:34:54,561 [INFO]   OK — 'Shrimp and Broccoli Stir Fry' | Scraped | 45mins | 17 ingredients
+2026-03-17 21:34:56,062 [INFO] [7/15] https://panlasangpinoy.com/biscoff-icebox-cake/
+2026-03-17 21:34:56,790 [INFO]   OK — 'Biscoff Icebox Cake' | Scraped | 45mins | 4 ingredients
+2026-03-17 21:34:58,291 [INFO] [8/15] https://panlasangpinoy.com/creamy-chicken-and-ham-macaroni-salad/
+2026-03-17 21:34:58,975 [INFO]   OK — 'Creamy Ham and Chicken Macaroni Salad' | Scraped | 45mins | 18 ingredients
+2026-03-17 21:35:00,475 [INFO] [9/15] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 21:35:01,386 [INFO]   OK — 'Crispy Fried Chicken Thighs' | Scraped | 45mins | 15 ingredients
+2026-03-17 21:35:02,887 [INFO] [10/15] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 21:35:03,696 [INFO]   OK — 'Curry Noodles' | Scraped | 45mins | 12 ingredients
+2026-03-17 21:35:05,197 [INFO] [11/15] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 21:35:06,088 [INFO]   OK — 'Spicy Pork Ribs Adobo' | Scraped | 45mins | 13 ingredients
+2026-03-17 21:35:07,589 [INFO] [12/15] https://panlasangpinoy.com/tahong-bicol-express/
+2026-03-17 21:35:08,518 [INFO]   OK — 'Tahong Bicol Express' | Scraped | 45mins | 12 ingredients
+2026-03-17 21:35:10,019 [INFO] [13/15] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 21:35:10,943 [INFO]   OK — 'Creamy Garlic Parmesan Chicken Pasta Recipe' | Scraped | 45mins | 17 ingredients
+2026-03-17 21:35:12,444 [INFO] [14/15] https://panlasangpinoy.com/butter-garlic-shrimp-pasta/
+2026-03-17 21:35:13,366 [INFO]   OK — 'Butter Garlic Shrimp Pasta' | Scraped | 45mins | 21 ingredients
+2026-03-17 21:35:14,867 [INFO] [15/15] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 21:35:16,406 [INFO]   OK — 'Chop Suey Recipe' | Scraped | 45mins | 19 ingredients
+2026-03-17 21:35:17,916 [INFO] 
+Done — 15/15 pages parsed successfully.
+
+2026-03-17 21:35:17,989 [INFO] SUCCESS — 15 recipes ready.
+2026-03-17 23:37:05,980 [INFO] =======================================================
+2026-03-17 23:37:05,980 [INFO] SCRAPER - panlasangpinoy.com/categories/recipes/
+2026-03-17 23:37:05,980 [INFO] =======================================================
+2026-03-17 23:37:05,980 [INFO] Fetching recipe index pages...
+2026-03-17 23:37:06,735 [INFO]   Page 1: +12 links (total 12)
+2026-03-17 23:37:08,693 [INFO]   Page 2: +12 links (total 24)
+2026-03-17 23:37:10,194 [INFO] Collected 24 unique recipe links.
+
+2026-03-17 23:37:10,197 [INFO] [1/15] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 23:37:10,741 [INFO]     WPRM nutrition: 0.0 kcal | P:1.0g  F:4.0g  C:2.0g  Na:584.0mg
+2026-03-17 23:37:10,743 [INFO]   OK - 'Air Fryer Tilapia' | Scraped | 45mins | 8 ingredients | 0.0 kcal | P:1.0g  C:2.0g  F:4.0g
+2026-03-17 23:37:12,243 [INFO] [2/15] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 23:37:12,750 [INFO]     WPRM nutrition: 0.0 kcal | P:34.0g  F:72.0g  C:36.0g  Na:228.0mg
+2026-03-17 23:37:12,752 [INFO]   OK - 'Ginataang Bangus' | Scraped | 45mins | 12 ingredients | 0.0 kcal | P:34.0g  C:36.0g  F:72.0g
+2026-03-17 23:37:14,252 [INFO] [3/15] https://panlasangpinoy.com/seafood-aligue-pasta/
+2026-03-17 23:37:14,762 [INFO]     WPRM nutrition: 0.0 kcal | P:26.0g  F:43.0g  C:35.0g  Na:1694.0mg
+2026-03-17 23:37:14,763 [INFO]   OK - 'Seafood Aligue Pasta' | Scraped | 45mins | 16 ingredients | 0.0 kcal | P:26.0g  C:35.0g  F:43.0g
+2026-03-17 23:37:16,264 [INFO] [4/15] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 23:37:17,872 [INFO]     WPRM nutrition: 0.0 kcal | P:2.0g  F:3.0g  C:11.0g  Na:1089.0mg
+2026-03-17 23:37:17,874 [INFO]   OK - 'Asian Cucumber Salad' | Scraped | 45mins | 10 ingredients | 0.0 kcal | P:2.0g  C:11.0g  F:3.0g
+2026-03-17 23:37:19,375 [INFO] [5/15] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 23:37:19,943 [INFO]     WPRM nutrition: 0.0 kcal | P:19.0g  F:68.0g  C:59.0g  Na:1480.0mg
+2026-03-17 23:37:19,945 [INFO]   OK - 'Fish Pochero (Filipino Fish and Vegetable Stew)' | Scraped | 45mins | 17 ingredients | 0.0 kcal | P:19.0g  C:59.0g  F:68.0g
+2026-03-17 23:37:21,445 [INFO] [6/15] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 23:37:22,033 [INFO]     WPRM nutrition: 0.0 kcal | P:22.0g  F:5.0g  C:14.0g  Na:1145.0mg
+2026-03-17 23:37:22,034 [INFO]   OK - 'Shrimp and Broccoli Stir Fry' | Scraped | 45mins | 17 ingredients | 0.0 kcal | P:22.0g  C:14.0g  F:5.0g
+2026-03-17 23:37:23,535 [INFO] [7/15] https://panlasangpinoy.com/biscoff-icebox-cake/
+2026-03-17 23:37:24,057 [INFO]     WPRM nutrition: 0.0 kcal | P:5.0g  F:31.0g  C:30.0g  Na:35.0mg
+2026-03-17 23:37:24,059 [INFO]   OK - 'Biscoff Icebox Cake' | Scraped | 45mins | 4 ingredients | 0.0 kcal | P:5.0g  C:30.0g  F:31.0g
+2026-03-17 23:37:25,560 [INFO] [8/15] https://panlasangpinoy.com/creamy-chicken-and-ham-macaroni-salad/
+2026-03-17 23:37:26,128 [INFO]     WPRM nutrition: 0.0 kcal | P:33.0g  F:35.0g  C:51.0g  Na:1277.0mg
+2026-03-17 23:37:26,129 [INFO]   OK - 'Creamy Ham and Chicken Macaroni Salad' | Scraped | 45mins | 18 ingredients | 0.0 kcal | P:33.0g  C:51.0g  F:35.0g
+2026-03-17 23:37:27,630 [INFO] [9/15] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 23:37:28,196 [INFO]     WPRM nutrition: 0.0 kcal | P:12.0g  F:120.0g  C:63.0g  Na:111.0mg
+2026-03-17 23:37:28,198 [INFO]   OK - 'Crispy Fried Chicken Thighs' | Scraped | 45mins | 15 ingredients | 0.0 kcal | P:12.0g  C:63.0g  F:120.0g
+2026-03-17 23:37:29,698 [INFO] [10/15] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 23:37:30,255 [INFO]     WPRM nutrition: 0.0 kcal | P:19.0g  F:37.0g  C:30.0g  Na:963.0mg
+2026-03-17 23:37:30,258 [INFO]   OK - 'Curry Noodles' | Scraped | 45mins | 12 ingredients | 0.0 kcal | P:19.0g  C:30.0g  F:37.0g
+2026-03-17 23:37:31,759 [INFO] [11/15] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:37:32,433 [INFO]     WPRM nutrition: 0.0 kcal | P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg
+2026-03-17 23:37:32,435 [INFO]   OK - 'Spicy Pork Ribs Adobo' | Scraped | 45mins | 13 ingredients | 0.0 kcal | P:32.0g  C:11.0g  F:53.0g
+2026-03-17 23:37:33,936 [INFO] [12/15] https://panlasangpinoy.com/tahong-bicol-express/
+2026-03-17 23:37:34,571 [INFO]     WPRM nutrition: 0.0 kcal | P:25.0g  F:38.0g  C:9.0g  Na:754.0mg
+2026-03-17 23:37:34,573 [INFO]   OK - 'Tahong Bicol Express' | Scraped | 45mins | 12 ingredients | 0.0 kcal | P:25.0g  C:9.0g  F:38.0g
+2026-03-17 23:37:36,074 [INFO] [13/15] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 23:37:37,159 [INFO]     WPRM nutrition: 0.0 kcal | P:35.0g  F:50.0g  C:91.0g  Na:1134.0mg
+2026-03-17 23:37:37,161 [INFO]   OK - 'Creamy Garlic Parmesan Chicken Pasta Recipe' | Scraped | 45mins | 17 ingredients | 0.0 kcal | P:35.0g  C:91.0g  F:50.0g
+2026-03-17 23:37:38,661 [INFO] [14/15] https://panlasangpinoy.com/butter-garlic-shrimp-pasta/
+2026-03-17 23:37:39,353 [INFO]     WPRM nutrition: 0.0 kcal | P:24.0g  F:49.0g  C:91.0g  Na:1751.0mg
+2026-03-17 23:37:39,355 [INFO]   OK - 'Butter Garlic Shrimp Pasta' | Scraped | 45mins | 21 ingredients | 0.0 kcal | P:24.0g  C:91.0g  F:49.0g
+2026-03-17 23:37:40,856 [INFO] [15/15] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 23:37:41,834 [INFO]     WPRM nutrition: 0.0 kcal | P:20.0g  F:13.0g  C:37.0g  Na:442.0mg
+2026-03-17 23:37:41,837 [INFO]   OK - 'Chop Suey Recipe' | Scraped | 45mins | 19 ingredients | 0.0 kcal | P:20.0g  C:37.0g  F:13.0g
+2026-03-17 23:37:43,339 [INFO] 
+Done - 15/15 pages parsed.
+
+2026-03-17 23:37:43,407 [INFO] CSV saved -> filipino_recipes_scraped.csv
+2026-03-17 23:37:43,488 [INFO] SQLite: 15 rows -> table 'scraped_recipes' in filipino_food_warehouse.db
+2026-03-17 23:37:43,489 [INFO] SUCCESS - 15 recipes ready.

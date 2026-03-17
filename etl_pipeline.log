@@ -1,0 +1,1062 @@
+2026-03-17 21:26:57,327 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 21:26:57,328 [INFO] ==================================================
+2026-03-17 21:26:57,328 [INFO] PHASE 1 — EXTRACT: Pulling live API data...
+2026-03-17 21:26:57,329 [INFO] ==================================================
+2026-03-17 21:26:58,944 [ERROR]   [Adobo] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:01,321 [ERROR]   [Sinigang] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:03,634 [ERROR]   [Pancit] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:06,243 [ERROR]   [Lumpia] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:08,722 [ERROR]   [Kare-Kare] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:11,258 [ERROR]   [Tinola] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:13,690 [ERROR]   [Sisig] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:16,014 [ERROR]   [Lechon] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:19,101 [ERROR]   [Pinakbet] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:21,703 [ERROR]   [Bulalo] — HTTP error: 401 Unauthorized
+2026-03-17 21:27:22,904 [WARNING] Failed queries: ['Adobo', 'Sinigang', 'Pancit', 'Lumpia', 'Kare-Kare', 'Tinola', 'Sisig', 'Lechon', 'Pinakbet', 'Bulalo']
+2026-03-17 21:27:22,904 [INFO] Extract complete — 0 raw records collected.
+
+2026-03-17 21:27:22,905 [INFO] ==================================================
+2026-03-17 21:27:22,905 [INFO] PHASE 2 — TRANSFORM: Cleaning & enriching data...
+2026-03-17 21:27:22,905 [INFO] ==================================================
+2026-03-17 21:27:22,906 [WARNING] No records to transform — returning empty DataFrame.
+2026-03-17 21:27:22,919 [INFO] ==================================================
+2026-03-17 21:27:22,919 [INFO] PHASE 3 — LOAD: Writing to warehouse...
+2026-03-17 21:27:22,919 [INFO] ==================================================
+2026-03-17 21:27:22,920 [WARNING] DataFrame is empty — skipping load.
+2026-03-17 21:27:22,921 [INFO] ETL PIPELINE COMPLETE in 25.59s
+2026-03-17 21:30:41,012 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 21:30:41,014 [INFO] =======================================================
+2026-03-17 21:30:41,014 [INFO] PHASE 1 — EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 21:30:41,014 [INFO] =======================================================
+2026-03-17 21:30:41,015 [INFO] 
+  [Adobo] Fetching category: https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 21:30:42,072 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 21:30:43,101 [INFO]       OK — 'Spicy Pork Ribs Adobo' | 45mins | 13 ingredients
+2026-03-17 21:30:44,602 [INFO]     [2/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 21:30:45,460 [INFO]       OK — 'Pata Humba (Braised Pork Hocks)' | 45mins | 16 ingredients
+2026-03-17 21:30:46,960 [INFO]     [3/5] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 21:30:47,836 [INFO]       OK — 'CPA (Chicken Pork Adobo)' | 45mins | 9 ingredients
+2026-03-17 21:30:49,338 [INFO]     [4/5] https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+2026-03-17 21:30:50,289 [INFO]       OK — 'Filipino Chicken Adobo Recipe' | 45mins | 10 ingredients
+2026-03-17 21:30:51,790 [INFO]     [5/5] https://panlasangpinoy.com/braised-pork-belly-with-potato-and-peppers/
+2026-03-17 21:30:52,983 [INFO]       OK — 'Braised Pork Belly with Potato and Peppers' | 45mins | 13 ingredients
+2026-03-17 21:30:54,506 [INFO] 
+  [Sinigang] Fetching category: https://panlasangpinoy.com/categories/recipes/sinigang-recipes/
+2026-03-17 21:30:55,346 [INFO]     [1/5] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 21:30:56,421 [INFO]       OK — 'Sinigang na Sardinas' | 45mins | 16 ingredients
+2026-03-17 21:30:57,922 [INFO]     [2/5] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 21:30:58,838 [INFO]       OK — 'Kusido Recipe' | 45mins | 9 ingredients
+2026-03-17 21:31:00,340 [INFO]     [3/5] https://panlasangpinoy.com/sinigang-sa-miso/
+2026-03-17 21:31:02,054 [INFO]       OK — 'Sinigang Sa Miso' | 45mins | 14 ingredients
+2026-03-17 21:31:03,591 [INFO]     [4/5] https://panlasangpinoy.com/lechon-sinigang/
+2026-03-17 21:31:04,724 [INFO]       OK — 'Lechon Sinigang' | 45mins | 14 ingredients
+2026-03-17 21:31:06,224 [INFO]     [5/5] https://panlasangpinoy.com/how-to-cook-sinigang-na-bangus/
+2026-03-17 21:31:07,120 [INFO]       OK — 'How to Cook Sinigang na Bangus' | 45mins | 23 ingredients
+2026-03-17 21:31:08,621 [INFO] 
+  [Chicken] Fetching category: https://panlasangpinoy.com/categories/recipes/chicken-recipes/
+2026-03-17 21:31:09,416 [INFO]     [1/5] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 21:31:11,268 [INFO]       OK — 'Crispy Fried Chicken Thighs' | 45mins | 15 ingredients
+2026-03-17 21:31:12,768 [INFO]     [2/5] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 21:31:14,081 [INFO]       OK — 'Creamy Garlic Parmesan Chicken Pasta Recipe' | 45mins | 17 ingredients
+2026-03-17 21:31:15,589 [INFO]     [3/5] https://panlasangpinoy.com/chicken-sotanghon-soup-with-patola/
+2026-03-17 21:31:17,290 [INFO]       OK — 'Chicken Sotanghon Soup with Patola' | 45mins | 12 ingredients
+2026-03-17 21:31:18,825 [INFO]     [4/5] https://panlasangpinoy.com/marry-me-chicken-pasta/
+2026-03-17 21:31:20,525 [INFO]       OK — 'Marry Me Chicken Pasta' | 45mins | 20 ingredients
+2026-03-17 21:31:22,025 [INFO]     [5/5] https://panlasangpinoy.com/salted-egg-chicken/
+2026-03-17 21:31:23,584 [INFO]       OK — 'Salted Egg Chicken' | 45mins | 14 ingredients
+2026-03-17 21:31:25,085 [INFO] 
+  [Pork] Fetching category: https://panlasangpinoy.com/categories/recipes/pork-recipes/
+2026-03-17 21:31:25,957 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 21:31:27,369 [INFO]       OK — 'Spicy Pork Ribs Adobo' | 45mins | 13 ingredients
+2026-03-17 21:31:28,896 [INFO]     [2/5] https://panlasangpinoy.com/honey-garlic-pork-chops/
+2026-03-17 21:31:31,546 [INFO]       OK — 'Honey Garlic Pork Chops' | 45mins | 22 ingredients
+2026-03-17 21:31:33,057 [INFO]     [3/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 21:31:34,707 [INFO]       OK — 'Pata Humba (Braised Pork Hocks)' | 45mins | 16 ingredients
+2026-03-17 21:31:36,211 [INFO]     [4/5] https://panlasangpinoy.com/fried-pork-belly-liempo/
+2026-03-17 21:31:38,530 [INFO]       OK — 'Fried Pork Belly Liempo' | 45mins | 15 ingredients
+2026-03-17 21:31:40,037 [INFO]     [5/5] https://panlasangpinoy.com/adobong-isaw-ng-baboy-tumbong-recipe/
+2026-03-17 21:31:41,112 [INFO]       OK — 'Adobong Isaw ng Baboy (Tumbong Recipe)' | 45mins | 15 ingredients
+2026-03-17 21:31:42,681 [INFO] 
+  [Beef] Fetching category: https://panlasangpinoy.com/categories/recipes/beef-recipes/
+2026-03-17 21:31:43,798 [INFO]     [1/5] https://panlasangpinoy.com/garlic-pepper-beef-in-mushroom-gravy/
+2026-03-17 21:31:45,272 [INFO]       OK — 'Garlic Pepper Beef in Mushroom Gravy' | 45mins | 15 ingredients
+2026-03-17 21:31:46,815 [INFO]     [2/5] https://panlasangpinoy.com/caldereta/
+2026-03-17 21:31:47,900 [INFO]       OK — 'Caldereta' | 45mins | 20 ingredients
+2026-03-17 21:31:49,402 [INFO]     [3/5] https://panlasangpinoy.com/retiro-beef-pares-with-chicharon-bulaklak/
+2026-03-17 21:31:51,017 [INFO]       OK — 'Retiro Beef Pares with Chicharon Bulaklak' | 45mins | 19 ingredients
+2026-03-17 21:31:52,525 [INFO]     [4/5] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 21:31:53,664 [INFO]       OK — 'Beef Chop Suey' | 45mins | 18 ingredients
+2026-03-17 21:31:55,171 [INFO]     [5/5] https://panlasangpinoy.com/batangas-kaldereta/
+2026-03-17 21:31:56,605 [INFO]       OK — 'Batangas Kaldereta' | 45mins | 17 ingredients
+2026-03-17 21:31:58,138 [INFO] 
+  [Noodles] Fetching category: https://panlasangpinoy.com/categories/recipes/noodle-recipes/
+2026-03-17 21:31:59,305 [INFO]     [1/5] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 21:32:00,567 [INFO]       OK — 'Curry Noodles' | 45mins | 12 ingredients
+2026-03-17 21:32:02,071 [INFO]     [2/5] https://panlasangpinoy.com/pancit-recipe/
+2026-03-17 21:32:03,128 [INFO]       OK — 'Pancit Recipe' | 45mins | 18 ingredients
+2026-03-17 21:32:04,630 [INFO]     [3/5] https://panlasangpinoy.com/filipino-pancit/
+2026-03-17 21:32:06,356 [INFO]       OK — 'Filipino Pancit Recipe' | 45mins | 14 ingredients
+2026-03-17 21:32:07,866 [INFO]     [4/5] https://panlasangpinoy.com/sotanghon-overload/
+2026-03-17 21:32:09,447 [INFO]       OK — 'Sotanghon Overload' | 45mins | 18 ingredients
+2026-03-17 21:32:10,948 [INFO]     [5/5] https://panlasangpinoy.com/batchoy-tagalog/
+2026-03-17 21:32:11,916 [INFO]       OK — 'Batchoy Tagalog' | 45mins | 13 ingredients
+2026-03-17 21:32:13,417 [INFO] 
+  [Rice] Fetching category: https://panlasangpinoy.com/categories/recipes/rice-recipes/
+2026-03-17 21:32:13,986 [INFO]     [1/5] https://panlasangpinoy.com/shrimp-fried-rice-with-sausage-vietnamese-fried-rice-recipe/
+2026-03-17 21:32:14,583 [INFO]       OK — 'Shrimp Fried Rice with Sausage (Vietnamese Fried Rice Recipe)' | 45mins | 15 ingredients
+2026-03-17 21:32:16,084 [INFO]     [2/5] https://panlasangpinoy.com/bbq-chicken-with-java-rice/
+2026-03-17 21:32:16,696 [INFO]       OK — 'BBQ Chicken with Java Rice' | 45mins | 15 ingredients
+2026-03-17 21:32:18,196 [INFO]     [3/5] https://panlasangpinoy.com/egg-fried-rice/
+2026-03-17 21:32:18,846 [INFO]       OK — 'Egg Fried Rice' | 45mins | 11 ingredients
+2026-03-17 21:32:20,347 [INFO]     [4/5] https://panlasangpinoy.com/chicken-fried-rice-recipe/
+2026-03-17 21:32:20,999 [INFO]       OK — 'Chicken Fried Rice Recipe' | 45mins | 11 ingredients
+2026-03-17 21:32:22,500 [INFO]     [5/5] https://panlasangpinoy.com/pinoy-breakfast-omelet-and-bacon-garlic-fried-rice/
+2026-03-17 21:32:23,101 [INFO]       OK — 'Pinoy Breakfast Omelet and Bacon Garlic Fried Rice' | 45mins | 14 ingredients
+2026-03-17 21:32:24,602 [INFO] 
+  [Seafood] Fetching category: https://panlasangpinoy.com/categories/recipes/fish-recipes-recipes/
+2026-03-17 21:32:25,167 [INFO]     [1/5] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 21:32:25,842 [INFO]       OK — 'Air Fryer Tilapia' | 45mins | 8 ingredients
+2026-03-17 21:32:27,343 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 21:32:28,013 [INFO]       OK — 'Ginataang Bangus' | 45mins | 12 ingredients
+2026-03-17 21:32:29,514 [INFO]     [3/5] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 21:32:30,168 [INFO]       OK — 'Fish Pochero (Filipino Fish and Vegetable Stew)' | 45mins | 17 ingredients
+2026-03-17 21:32:31,669 [INFO]     [4/5] https://panlasangpinoy.com/tulingan-bistek-braised-bullet-tuna-in-soy-sauce-and-onion/
+2026-03-17 21:32:32,269 [INFO]       OK — 'Tulingan Bistek (Braised Bullet Tuna in Soy Sauce and Onion)' | 45mins | 12 ingredients
+2026-03-17 21:32:33,770 [INFO]     [5/5] https://panlasangpinoy.com/sarciado/
+2026-03-17 21:32:34,455 [INFO]       OK — 'Sarciado' | 45mins | 10 ingredients
+2026-03-17 21:32:35,956 [INFO] 
+  [Vegetable] Fetching category: https://panlasangpinoy.com/categories/recipes/vegetable-recipes/
+2026-03-17 21:32:36,526 [INFO]     [1/5] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 21:32:37,177 [INFO]       OK — 'Asian Cucumber Salad' | 45mins | 10 ingredients
+2026-03-17 21:32:38,678 [INFO]     [2/5] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 21:32:39,340 [INFO]       OK — 'Shrimp and Broccoli Stir Fry' | 45mins | 17 ingredients
+2026-03-17 21:32:40,840 [INFO]     [3/5] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 21:32:41,494 [INFO]       OK — 'Chop Suey Recipe' | 45mins | 19 ingredients
+2026-03-17 21:32:42,994 [INFO]     [4/5] https://panlasangpinoy.com/ginisang-sitaw-with-bell-pepper/
+2026-03-17 21:32:43,592 [INFO]       OK — 'Ginisang Sitaw with Bell Pepper' | 45mins | 12 ingredients
+2026-03-17 21:32:45,093 [INFO]     [5/5] https://panlasangpinoy.com/ginisang-monggo-with-kalabasa/
+2026-03-17 21:32:45,717 [INFO]       OK — 'Ginisang Monggo with Kalabasa' | 45mins | 14 ingredients
+2026-03-17 21:32:47,217 [INFO] 
+  [Ginataan] Fetching category: https://panlasangpinoy.com/categories/recipes/ginataan-recipes/
+2026-03-17 21:32:47,844 [INFO]     [1/5] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 21:32:48,503 [INFO]       OK — 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | 45mins | 14 ingredients
+2026-03-17 21:32:50,004 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-kalabasa/
+2026-03-17 21:32:50,677 [INFO]       OK — 'Ginataang Kalabasa' | 45mins | 10 ingredients
+2026-03-17 21:32:52,178 [INFO]     [3/5] https://panlasangpinoy.com/chicken-gizzard-ginataan/
+2026-03-17 21:32:52,802 [INFO]       OK — 'Chicken Gizzard Ginataan' | 45mins | 11 ingredients
+2026-03-17 21:32:54,302 [INFO]     [4/5] https://panlasangpinoy.com/fish-in-coconut-milk-with-pineapple-filipino-fish-stew/
+2026-03-17 21:32:54,928 [INFO]       OK — 'Fish in Coconut Milk with Pineapple (Filipino Fish Stew)' | 45mins | 12 ingredients
+2026-03-17 21:32:56,429 [INFO]     [5/5] https://panlasangpinoy.com/chicken-gising-gising/
+2026-03-17 21:32:57,070 [INFO]       OK — 'Chicken Gising-gising' | 45mins | 11 ingredients
+2026-03-17 21:32:58,571 [INFO] 
+Extract complete — 50 raw records collected.
+
+2026-03-17 21:32:58,572 [INFO] =======================================================
+2026-03-17 21:32:58,572 [INFO] PHASE 2 — TRANSFORM: Cleaning & enriching data...
+2026-03-17 21:32:58,573 [INFO] =======================================================
+2026-03-17 21:32:58,604 [INFO]   Raw records: 50
+2026-03-17 21:32:58,634 [INFO]   After dedup: 48 (removed 2 duplicates)
+2026-03-17 21:32:58,635 [INFO]   After quality filter: 48 (removed 0 junk rows)
+2026-03-17 21:32:58,657 [INFO]   Final clean records: 48
+
+2026-03-17 21:32:58,657 [INFO] =======================================================
+2026-03-17 21:32:58,657 [INFO] PHASE 3 — LOAD: Writing to warehouse...
+2026-03-17 21:32:58,657 [INFO] =======================================================
+2026-03-17 21:32:58,801 [INFO] 
+  SUCCESS — 48 recipes loaded.
+
+2026-03-17 21:32:58,802 [INFO] ETL PIPELINE COMPLETE in 137.79s
+2026-03-17 21:43:25,753 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 21:43:25,753 [INFO] =======================================================
+2026-03-17 21:43:25,753 [INFO] PHASE 1 — EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 21:43:25,753 [INFO] =======================================================
+2026-03-17 21:43:25,753 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 21:43:26,500 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 21:43:27,093 [INFO]       OK — 'Spicy Pork Ribs Adobo' | 45mins | 13 ingredients
+2026-03-17 21:43:28,594 [INFO]     [2/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 21:43:29,164 [INFO]       OK — 'Pata Humba (Braised Pork Hocks)' | 45mins | 16 ingredients
+2026-03-17 21:43:30,665 [INFO]     [3/5] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 21:43:31,287 [INFO]       OK — 'CPA (Chicken Pork Adobo)' | 45mins | 9 ingredients
+2026-03-17 21:43:32,788 [INFO]     [4/5] https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+2026-03-17 21:43:33,480 [INFO]       OK — 'Filipino Chicken Adobo Recipe' | 45mins | 10 ingredients
+2026-03-17 21:43:34,981 [INFO]     [5/5] https://panlasangpinoy.com/braised-pork-belly-with-potato-and-peppers/
+2026-03-17 21:43:35,549 [INFO]       OK — 'Braised Pork Belly with Potato and Peppers' | 45mins | 13 ingredients
+2026-03-17 21:43:37,049 [INFO] 
+  [Sinigang] https://panlasangpinoy.com/categories/recipes/sinigang-recipes/
+2026-03-17 21:43:37,615 [INFO]     [1/5] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 21:43:38,244 [INFO]       OK — 'Sinigang na Sardinas' | 45mins | 16 ingredients
+2026-03-17 21:43:39,745 [INFO]     [2/5] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 21:43:40,366 [INFO]       OK — 'Kusido Recipe' | 45mins | 9 ingredients
+2026-03-17 21:43:41,867 [INFO]     [3/5] https://panlasangpinoy.com/sinigang-sa-miso/
+2026-03-17 21:43:42,512 [INFO]       OK — 'Sinigang Sa Miso' | 45mins | 14 ingredients
+2026-03-17 21:43:44,013 [INFO]     [4/5] https://panlasangpinoy.com/lechon-sinigang/
+2026-03-17 21:43:44,632 [INFO]       OK — 'Lechon Sinigang' | 45mins | 14 ingredients
+2026-03-17 21:43:46,132 [INFO]     [5/5] https://panlasangpinoy.com/how-to-cook-sinigang-na-bangus/
+2026-03-17 21:43:46,757 [INFO]       OK — 'How to Cook Sinigang na Bangus' | 45mins | 23 ingredients
+2026-03-17 21:43:48,258 [INFO] 
+  [Chicken] https://panlasangpinoy.com/categories/recipes/chicken-recipes/
+2026-03-17 21:43:48,795 [INFO]     [1/5] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 21:43:49,413 [INFO]       OK — 'Crispy Fried Chicken Thighs' | 45mins | 15 ingredients
+2026-03-17 21:43:50,914 [INFO]     [2/5] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 21:43:55,159 [INFO]       OK — 'Creamy Garlic Parmesan Chicken Pasta Recipe' | 45mins | 17 ingredients
+2026-03-17 21:43:56,659 [INFO]     [3/5] https://panlasangpinoy.com/chicken-sotanghon-soup-with-patola/
+2026-03-17 21:43:57,373 [INFO]       OK — 'Chicken Sotanghon Soup with Patola' | 45mins | 12 ingredients
+2026-03-17 21:43:58,875 [INFO]     [4/5] https://panlasangpinoy.com/marry-me-chicken-pasta/
+2026-03-17 21:43:59,522 [INFO]       OK — 'Marry Me Chicken Pasta' | 45mins | 20 ingredients
+2026-03-17 21:44:01,023 [INFO]     [5/5] https://panlasangpinoy.com/salted-egg-chicken/
+2026-03-17 21:44:01,674 [INFO]       OK — 'Salted Egg Chicken' | 45mins | 14 ingredients
+2026-03-17 21:44:03,175 [INFO] 
+  [Pork] https://panlasangpinoy.com/categories/recipes/pork-recipes/
+2026-03-17 21:44:04,134 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 21:44:04,785 [INFO]       OK — 'Spicy Pork Ribs Adobo' | 45mins | 13 ingredients
+2026-03-17 21:44:06,286 [INFO]     [2/5] https://panlasangpinoy.com/honey-garlic-pork-chops/
+2026-03-17 21:44:06,957 [INFO]       OK — 'Honey Garlic Pork Chops' | 45mins | 22 ingredients
+2026-03-17 21:44:08,458 [INFO]     [3/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 21:44:09,045 [INFO]       OK — 'Pata Humba (Braised Pork Hocks)' | 45mins | 16 ingredients
+2026-03-17 21:44:10,546 [INFO]     [4/5] https://panlasangpinoy.com/fried-pork-belly-liempo/
+2026-03-17 21:44:11,156 [INFO]       OK — 'Fried Pork Belly Liempo' | 45mins | 15 ingredients
+2026-03-17 21:44:12,656 [INFO]     [5/5] https://panlasangpinoy.com/adobong-isaw-ng-baboy-tumbong-recipe/
+2026-03-17 21:44:13,229 [INFO]       OK — 'Adobong Isaw ng Baboy (Tumbong Recipe)' | 45mins | 15 ingredients
+2026-03-17 21:44:14,730 [INFO] 
+  [Beef] https://panlasangpinoy.com/categories/recipes/beef-recipes/
+2026-03-17 21:44:15,263 [INFO]     [1/5] https://panlasangpinoy.com/garlic-pepper-beef-in-mushroom-gravy/
+2026-03-17 21:44:15,884 [INFO]       OK — 'Garlic Pepper Beef in Mushroom Gravy' | 45mins | 15 ingredients
+2026-03-17 21:44:17,385 [INFO]     [2/5] https://panlasangpinoy.com/caldereta/
+2026-03-17 21:44:18,039 [INFO]       OK — 'Caldereta' | 45mins | 20 ingredients
+2026-03-17 21:44:19,540 [INFO]     [3/5] https://panlasangpinoy.com/retiro-beef-pares-with-chicharon-bulaklak/
+2026-03-17 21:44:20,306 [INFO]       OK — 'Retiro Beef Pares with Chicharon Bulaklak' | 45mins | 19 ingredients
+2026-03-17 21:44:21,807 [INFO]     [4/5] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 21:44:22,437 [INFO]       OK — 'Beef Chop Suey' | 45mins | 18 ingredients
+2026-03-17 21:44:23,938 [INFO]     [5/5] https://panlasangpinoy.com/batangas-kaldereta/
+2026-03-17 21:44:24,562 [INFO]       OK — 'Batangas Kaldereta' | 45mins | 17 ingredients
+2026-03-17 21:44:26,063 [INFO] 
+  [Noodles] https://panlasangpinoy.com/categories/recipes/noodle-recipes/
+2026-03-17 21:44:26,583 [INFO]     [1/5] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 21:44:27,141 [INFO]       OK — 'Curry Noodles' | 45mins | 12 ingredients
+2026-03-17 21:44:28,641 [INFO]     [2/5] https://panlasangpinoy.com/pancit-recipe/
+2026-03-17 21:44:29,230 [INFO]       OK — 'Pancit Recipe' | 45mins | 18 ingredients
+2026-03-17 21:44:30,731 [INFO]     [3/5] https://panlasangpinoy.com/filipino-pancit/
+2026-03-17 21:44:31,307 [INFO]       OK — 'Filipino Pancit Recipe' | 45mins | 14 ingredients
+2026-03-17 21:44:32,808 [INFO]     [4/5] https://panlasangpinoy.com/sotanghon-overload/
+2026-03-17 21:44:33,490 [INFO]       OK — 'Sotanghon Overload' | 45mins | 18 ingredients
+2026-03-17 21:44:34,991 [INFO]     [5/5] https://panlasangpinoy.com/batchoy-tagalog/
+2026-03-17 21:44:35,640 [INFO]       OK — 'Batchoy Tagalog' | 45mins | 13 ingredients
+2026-03-17 21:44:37,141 [INFO] 
+  [Rice] https://panlasangpinoy.com/categories/recipes/rice-recipes/
+2026-03-17 21:44:37,778 [INFO]     [1/5] https://panlasangpinoy.com/shrimp-fried-rice-with-sausage-vietnamese-fried-rice-recipe/
+2026-03-17 21:44:38,442 [INFO]       OK — 'Shrimp Fried Rice with Sausage (Vietnamese Fried Rice Recipe)' | 45mins | 15 ingredients
+2026-03-17 21:44:39,943 [INFO]     [2/5] https://panlasangpinoy.com/bbq-chicken-with-java-rice/
+2026-03-17 21:44:40,602 [INFO]       OK — 'BBQ Chicken with Java Rice' | 45mins | 15 ingredients
+2026-03-17 21:44:42,103 [INFO]     [3/5] https://panlasangpinoy.com/egg-fried-rice/
+2026-03-17 21:44:42,771 [INFO]       OK — 'Egg Fried Rice' | 45mins | 11 ingredients
+2026-03-17 21:44:44,272 [INFO]     [4/5] https://panlasangpinoy.com/chicken-fried-rice-recipe/
+2026-03-17 21:44:44,976 [INFO]       OK — 'Chicken Fried Rice Recipe' | 45mins | 11 ingredients
+2026-03-17 21:44:46,477 [INFO]     [5/5] https://panlasangpinoy.com/pinoy-breakfast-omelet-and-bacon-garlic-fried-rice/
+2026-03-17 21:44:47,386 [INFO]       OK — 'Pinoy Breakfast Omelet and Bacon Garlic Fried Rice' | 45mins | 14 ingredients
+2026-03-17 21:44:48,886 [INFO] 
+  [Seafood] https://panlasangpinoy.com/categories/recipes/fish-recipes-recipes/
+2026-03-17 21:44:49,514 [INFO]     [1/5] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 21:44:50,210 [INFO]       OK — 'Air Fryer Tilapia' | 45mins | 8 ingredients
+2026-03-17 21:44:51,711 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 21:44:52,828 [INFO]       OK — 'Ginataang Bangus' | 45mins | 12 ingredients
+2026-03-17 21:44:54,329 [INFO]     [3/5] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 21:44:55,311 [INFO]       OK — 'Fish Pochero (Filipino Fish and Vegetable Stew)' | 45mins | 17 ingredients
+2026-03-17 21:44:56,812 [INFO]     [4/5] https://panlasangpinoy.com/tulingan-bistek-braised-bullet-tuna-in-soy-sauce-and-onion/
+2026-03-17 21:44:57,758 [INFO]       OK — 'Tulingan Bistek (Braised Bullet Tuna in Soy Sauce and Onion)' | 45mins | 12 ingredients
+2026-03-17 21:44:59,258 [INFO]     [5/5] https://panlasangpinoy.com/sarciado/
+2026-03-17 21:44:59,985 [INFO]       OK — 'Sarciado' | 45mins | 10 ingredients
+2026-03-17 21:45:01,486 [INFO] 
+  [Vegetable] https://panlasangpinoy.com/categories/recipes/vegetable-recipes/
+2026-03-17 21:45:02,092 [INFO]     [1/5] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 21:45:02,771 [INFO]       OK — 'Asian Cucumber Salad' | 45mins | 10 ingredients
+2026-03-17 21:45:04,272 [INFO]     [2/5] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 21:45:05,272 [INFO]       OK — 'Shrimp and Broccoli Stir Fry' | 45mins | 17 ingredients
+2026-03-17 21:45:06,773 [INFO]     [3/5] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 21:45:07,549 [INFO]       OK — 'Chop Suey Recipe' | 45mins | 19 ingredients
+2026-03-17 21:45:09,050 [INFO]     [4/5] https://panlasangpinoy.com/ginisang-sitaw-with-bell-pepper/
+2026-03-17 21:45:10,459 [INFO]       OK — 'Ginisang Sitaw with Bell Pepper' | 45mins | 12 ingredients
+2026-03-17 21:45:11,960 [INFO]     [5/5] https://panlasangpinoy.com/ginisang-monggo-with-kalabasa/
+2026-03-17 21:45:13,037 [INFO]       OK — 'Ginisang Monggo with Kalabasa' | 45mins | 14 ingredients
+2026-03-17 21:45:14,538 [INFO] 
+  [Ginataan] https://panlasangpinoy.com/categories/recipes/ginataan-recipes/
+2026-03-17 21:45:15,534 [INFO]     [1/5] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 21:45:17,066 [INFO]       OK — 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | 45mins | 14 ingredients
+2026-03-17 21:45:18,566 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-kalabasa/
+2026-03-17 21:45:20,483 [INFO]       OK — 'Ginataang Kalabasa' | 45mins | 10 ingredients
+2026-03-17 21:45:21,984 [INFO]     [3/5] https://panlasangpinoy.com/chicken-gizzard-ginataan/
+2026-03-17 21:45:23,449 [INFO]       OK — 'Chicken Gizzard Ginataan' | 45mins | 11 ingredients
+2026-03-17 21:45:24,950 [INFO]     [4/5] https://panlasangpinoy.com/fish-in-coconut-milk-with-pineapple-filipino-fish-stew/
+2026-03-17 21:45:26,079 [INFO]       OK — 'Fish in Coconut Milk with Pineapple (Filipino Fish Stew)' | 45mins | 12 ingredients
+2026-03-17 21:45:27,580 [INFO]     [5/5] https://panlasangpinoy.com/chicken-gising-gising/
+2026-03-17 21:45:28,727 [INFO]       OK — 'Chicken Gising-gising' | 45mins | 11 ingredients
+2026-03-17 21:45:30,228 [INFO] 
+Extract complete — 50 raw records.
+
+2026-03-17 21:45:30,229 [INFO] =======================================================
+2026-03-17 21:45:30,229 [INFO] PHASE 1.5 — ENRICH: Estimating calories via Open Food Facts...
+2026-03-17 21:45:30,229 [INFO] =======================================================
+2026-03-17 21:45:30,229 [INFO]   [1/50] Estimating kcal for 'Spicy Pork Ribs Adobo'...
+2026-03-17 21:47:39,438 [INFO]   [2/50] Estimating kcal for 'Pata Humba (Braised Pork Hocks)'...
+2026-03-17 21:49:34,039 [INFO]   [3/50] Estimating kcal for 'CPA (Chicken Pork Adobo)'...
+2026-03-17 21:50:26,732 [INFO]   [4/50] Estimating kcal for 'Filipino Chicken Adobo Recipe'...
+2026-03-17 21:51:09,078 [INFO]   [5/50] Estimating kcal for 'Braised Pork Belly with Potato and Peppers'...
+2026-03-17 21:52:00,202 [INFO]   [6/50] Estimating kcal for 'Sinigang na Sardinas'...
+2026-03-17 21:54:17,958 [INFO]   [7/50] Estimating kcal for 'Kusido Recipe'...
+2026-03-17 21:54:56,866 [INFO]   [8/50] Estimating kcal for 'Sinigang Sa Miso'...
+2026-03-17 21:56:06,615 [INFO]   [9/50] Estimating kcal for 'Lechon Sinigang'...
+2026-03-17 21:56:48,099 [INFO]   [10/50] Estimating kcal for 'How to Cook Sinigang na Bangus'...
+2026-03-17 22:27:56,372 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 22:27:56,373 [INFO] =======================================================
+2026-03-17 22:27:56,373 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 22:27:56,373 [INFO] =======================================================
+2026-03-17 22:27:56,373 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 22:27:57,483 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 22:35:23,527 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 22:35:23,527 [INFO] =======================================================
+2026-03-17 22:35:23,528 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 22:35:23,528 [INFO] =======================================================
+2026-03-17 22:35:23,528 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 22:35:24,285 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 22:42:42,213 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 22:42:42,214 [INFO] =======================================================
+2026-03-17 22:42:42,214 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 22:42:42,214 [INFO] =======================================================
+2026-03-17 22:42:42,214 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 22:42:43,072 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:14:47,354 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 23:14:47,354 [INFO] =======================================================
+2026-03-17 23:14:47,354 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 23:14:47,354 [INFO] =======================================================
+2026-03-17 23:14:47,355 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 23:14:48,188 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:14:48,746 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:14:48,748 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | 13 ingredients | 0.0 kcal | P:32.0g  C:11.0g  F:53.0g
+2026-03-17 23:14:50,249 [INFO]     [2/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:14:50,841 [INFO]     Nutrition scraped: 0.0 kcal | P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:14:50,843 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | 16 ingredients | 0.0 kcal | P:100.0g  C:39.0g  F:89.0g
+2026-03-17 23:14:52,344 [INFO]     [3/5] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 23:14:52,970 [INFO]     Nutrition scraped: 0.0 kcal | P:40.0g  F:104.0g  C:6.0g  Na:1356.0mg  Fiber:1.0g
+2026-03-17 23:14:52,972 [INFO]       OK - 'CPA (Chicken Pork Adobo)' | Nonemins | 9 ingredients | 0.0 kcal | P:40.0g  C:6.0g  F:104.0g
+2026-03-17 23:14:54,472 [INFO]     [4/5] https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+2026-03-17 23:14:54,964 [INFO]     Nutrition scraped: 0.0 kcal | P:44.0g  F:44.0g  C:4.0g  Na:1317.0mg  Fiber:0.0g
+2026-03-17 23:14:54,965 [INFO]       OK - 'Filipino Chicken Adobo Recipe' | Nonemins | 10 ingredients | 0.0 kcal | P:44.0g  C:4.0g  F:44.0g
+2026-03-17 23:14:56,466 [INFO]     [5/5] https://panlasangpinoy.com/braised-pork-belly-with-potato-and-peppers/
+2026-03-17 23:14:57,036 [INFO]     Nutrition scraped: 0.0 kcal | P:31.0g  F:160.0g  C:10.0g  Na:1445.0mg  Fiber:1.0g
+2026-03-17 23:14:57,038 [INFO]       OK - 'Braised Pork Belly with Potato and Peppers' | Nonemins | 13 ingredients | 0.0 kcal | P:31.0g  C:10.0g  F:160.0g
+2026-03-17 23:14:58,539 [INFO] 
+  [Sinigang] https://panlasangpinoy.com/categories/recipes/sinigang-recipes/
+2026-03-17 23:14:58,959 [INFO]     [1/5] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 23:14:59,461 [INFO]     Nutrition scraped: 0.0 kcal | P:297.0g  F:151.0g  C:141.0g  Na:3964.0mg  Fiber:49.0g
+2026-03-17 23:14:59,462 [INFO]       OK - 'Sinigang na Sardinas' | Nonemins | 16 ingredients | 0.0 kcal | P:297.0g  C:141.0g  F:151.0g
+2026-03-17 23:15:00,963 [INFO]     [2/5] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 23:15:01,445 [INFO]     Nutrition scraped: 0.0 kcal | P:46.0g  F:4.0g  C:4.0g  Na:134.0mg  Fiber:1.0g
+2026-03-17 23:15:01,446 [INFO]       OK - 'Kusido Recipe' | Nonemins | 9 ingredients | 0.0 kcal | P:46.0g  C:4.0g  F:4.0g
+2026-03-17 23:15:02,947 [INFO]     [3/5] https://panlasangpinoy.com/sinigang-sa-miso/
+2026-03-17 23:15:03,434 [INFO]     Nutrition scraped: 0.0 kcal | P:53.0g  F:16.0g  C:26.0g  Na:1657.0mg  Fiber:9.0g
+2026-03-17 23:15:03,436 [INFO]       OK - 'Sinigang Sa Miso' | Nonemins | 14 ingredients | 0.0 kcal | P:53.0g  C:26.0g  F:16.0g
+2026-03-17 23:15:04,937 [INFO]     [4/5] https://panlasangpinoy.com/lechon-sinigang/
+2026-03-17 23:15:05,824 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:953.0g  C:124.0g  Na:304.0mg  Fiber:48.0g
+2026-03-17 23:15:05,825 [INFO]       OK - 'Lechon Sinigang' | Nonemins | 14 ingredients | 0.0 kcal | P:32.0g  C:124.0g  F:953.0g
+2026-03-17 23:15:07,326 [INFO]     [5/5] https://panlasangpinoy.com/how-to-cook-sinigang-na-bangus/
+2026-03-17 23:15:07,875 [INFO]     Nutrition scraped: 0.0 kcal | P:383.0g  F:136.0g  C:118.0g  Na:6691.0mg  Fiber:37.0g
+2026-03-17 23:15:07,876 [INFO]       OK - 'How to Cook Sinigang na Bangus' | Nonemins | 23 ingredients | 0.0 kcal | P:383.0g  C:118.0g  F:136.0g
+2026-03-17 23:15:09,377 [INFO] 
+  [Chicken] https://panlasangpinoy.com/categories/recipes/chicken-recipes/
+2026-03-17 23:15:09,830 [INFO]     [1/5] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 23:15:10,337 [INFO]     Nutrition scraped: 0.0 kcal | P:12.0g  F:120.0g  C:63.0g  Na:111.0mg  Fiber:2.0g
+2026-03-17 23:15:10,338 [INFO]       OK - 'Crispy Fried Chicken Thighs' | Nonemins | 15 ingredients | 0.0 kcal | P:12.0g  C:63.0g  F:120.0g
+2026-03-17 23:15:11,839 [INFO]     [2/5] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 23:15:12,373 [INFO]     Nutrition scraped: 0.0 kcal | P:35.0g  F:50.0g  C:91.0g  Na:1134.0mg  Fiber:6.0g
+2026-03-17 23:15:12,375 [INFO]       OK - 'Creamy Garlic Parmesan Chicken Pasta Recipe' | Nonemins | 17 ingredients | 0.0 kcal | P:35.0g  C:91.0g  F:50.0g
+2026-03-17 23:15:13,876 [INFO]     [3/5] https://panlasangpinoy.com/chicken-sotanghon-soup-with-patola/
+2026-03-17 23:15:14,390 [INFO]     Nutrition scraped: 0.0 kcal | P:23.0g  F:24.0g  C:23.0g  Na:335.0mg  Fiber:1.0g
+2026-03-17 23:15:14,392 [INFO]       OK - 'Chicken Sotanghon Soup with Patola' | Nonemins | 12 ingredients | 0.0 kcal | P:23.0g  C:23.0g  F:24.0g
+2026-03-17 23:15:15,892 [INFO]     [4/5] https://panlasangpinoy.com/marry-me-chicken-pasta/
+2026-03-17 23:15:16,381 [INFO]     Nutrition scraped: 0.0 kcal | P:29.0g  F:31.0g  C:67.0g  Na:1004.0mg  Fiber:4.0g
+2026-03-17 23:15:16,383 [INFO]       OK - 'Marry Me Chicken Pasta' | Nonemins | 20 ingredients | 0.0 kcal | P:29.0g  C:67.0g  F:31.0g
+2026-03-17 23:15:17,883 [INFO]     [5/5] https://panlasangpinoy.com/salted-egg-chicken/
+2026-03-17 23:15:18,365 [INFO]     Nutrition scraped: 0.0 kcal | P:33.0g  F:170.0g  C:31.0g  Na:242.0mg  Fiber:1.0g
+2026-03-17 23:15:18,367 [INFO]       OK - 'Salted Egg Chicken' | Nonemins | 14 ingredients | 0.0 kcal | P:33.0g  C:31.0g  F:170.0g
+2026-03-17 23:15:19,868 [INFO] 
+  [Pork] https://panlasangpinoy.com/categories/recipes/pork-recipes/
+2026-03-17 23:15:20,282 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:15:20,780 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:15:20,781 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | 13 ingredients | 0.0 kcal | P:32.0g  C:11.0g  F:53.0g
+2026-03-17 23:15:22,282 [INFO]     [2/5] https://panlasangpinoy.com/honey-garlic-pork-chops/
+2026-03-17 23:15:23,383 [INFO]     Nutrition scraped: 0.0 kcal | P:38.0g  F:25.0g  C:26.0g  Na:980.0mg  Fiber:1.0g
+2026-03-17 23:15:23,396 [INFO]       OK - 'Honey Garlic Pork Chops' | Nonemins | 22 ingredients | 0.0 kcal | P:38.0g  C:26.0g  F:25.0g
+2026-03-17 23:15:24,903 [INFO]     [3/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:15:25,528 [INFO]     Nutrition scraped: 0.0 kcal | P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:15:25,532 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | 16 ingredients | 0.0 kcal | P:100.0g  C:39.0g  F:89.0g
+2026-03-17 23:15:27,033 [INFO]     [4/5] https://panlasangpinoy.com/fried-pork-belly-liempo/
+2026-03-17 23:15:27,527 [INFO]     Nutrition scraped: 0.0 kcal | P:27.0g  F:167.0g  C:19.0g  Na:210.0mg  Fiber:1.0g
+2026-03-17 23:15:27,528 [INFO]       OK - 'Fried Pork Belly Liempo' | Nonemins | 15 ingredients | 0.0 kcal | P:27.0g  C:19.0g  F:167.0g
+2026-03-17 23:15:29,029 [INFO]     [5/5] https://panlasangpinoy.com/adobong-isaw-ng-baboy-tumbong-recipe/
+2026-03-17 23:15:29,529 [INFO]     Nutrition scraped: 0.0 kcal | P:59.0g  F:27.0g  C:8.0g  Na:6022.0mg  Fiber:1.0g
+2026-03-17 23:15:29,531 [INFO]       OK - 'Adobong Isaw ng Baboy (Tumbong Recipe)' | Nonemins | 15 ingredients | 0.0 kcal | P:59.0g  C:8.0g  F:27.0g
+2026-03-17 23:15:31,032 [INFO] 
+  [Beef] https://panlasangpinoy.com/categories/recipes/beef-recipes/
+2026-03-17 23:15:31,485 [INFO]     [1/5] https://panlasangpinoy.com/garlic-pepper-beef-in-mushroom-gravy/
+2026-03-17 23:15:32,028 [INFO]     Nutrition scraped: 0.0 kcal | P:38.0g  F:24.0g  C:12.0g  Na:1180.0mg  Fiber:2.0g
+2026-03-17 23:15:32,030 [INFO]       OK - 'Garlic Pepper Beef in Mushroom Gravy' | Nonemins | 15 ingredients | 0.0 kcal | P:38.0g  C:12.0g  F:24.0g
+2026-03-17 23:15:33,531 [INFO]     [2/5] https://panlasangpinoy.com/caldereta/
+2026-03-17 23:15:34,030 [INFO]     Nutrition scraped: 0.0 kcal | P:469.0g  F:895.0g  C:112.0g  Na:12072.0mg  Fiber:31.0g
+2026-03-17 23:15:34,031 [INFO]       OK - 'Caldereta' | Nonemins | 20 ingredients | 0.0 kcal | P:469.0g  C:112.0g  F:895.0g
+2026-03-17 23:15:35,532 [INFO]     [3/5] https://panlasangpinoy.com/retiro-beef-pares-with-chicharon-bulaklak/
+2026-03-17 23:15:36,521 [INFO]     Nutrition scraped: 0.0 kcal | P:117.0g  F:248.0g  C:114.0g  Na:7128.0mg  Fiber:2.0g
+2026-03-17 23:15:36,522 [INFO]       OK - 'Retiro Beef Pares with Chicharon Bulaklak' | Nonemins | 19 ingredients | 0.0 kcal | P:117.0g  C:114.0g  F:248.0g
+2026-03-17 23:15:38,023 [INFO]     [4/5] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 23:15:38,542 [INFO]     Nutrition scraped: 0.0 kcal | P:31.0g  F:19.0g  C:22.0g  Na:1176.0mg  Fiber:6.0g
+2026-03-17 23:15:38,543 [INFO]       OK - 'Beef Chop Suey' | Nonemins | 18 ingredients | 0.0 kcal | P:31.0g  C:22.0g  F:19.0g
+2026-03-17 23:15:40,044 [INFO]     [5/5] https://panlasangpinoy.com/batangas-kaldereta/
+2026-03-17 23:15:40,539 [INFO]     Nutrition scraped: 0.0 kcal | P:297.0g  F:211.0g  C:63.0g  Na:7460.0mg  Fiber:4.0g
+2026-03-17 23:15:40,541 [INFO]       OK - 'Batangas Kaldereta' | Nonemins | 17 ingredients | 0.0 kcal | P:297.0g  C:63.0g  F:211.0g
+2026-03-17 23:15:42,041 [INFO] 
+  [Noodles] https://panlasangpinoy.com/categories/recipes/noodle-recipes/
+2026-03-17 23:15:42,502 [INFO]     [1/5] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 23:15:43,032 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:37.0g  C:30.0g  Na:963.0mg  Fiber:6.0g
+2026-03-17 23:15:43,033 [INFO]       OK - 'Curry Noodles' | Nonemins | 12 ingredients | 0.0 kcal | P:19.0g  C:30.0g  F:37.0g
+2026-03-17 23:15:44,534 [INFO]     [2/5] https://panlasangpinoy.com/pancit-recipe/
+2026-03-17 23:15:45,071 [INFO]     Nutrition scraped: 0.0 kcal | P:34.0g  F:60.0g  C:92.0g  Na:1313.0mg  Fiber:8.0g
+2026-03-17 23:15:45,073 [INFO]       OK - 'Pancit Recipe' | Nonemins | 18 ingredients | 0.0 kcal | P:34.0g  C:92.0g  F:60.0g
+2026-03-17 23:15:46,574 [INFO]     [3/5] https://panlasangpinoy.com/filipino-pancit/
+2026-03-17 23:15:47,113 [INFO]     Nutrition scraped: 0.0 kcal | P:73.0g  F:170.0g  C:268.0g  Na:7299.0mg  Fiber:33.0g
+2026-03-17 23:15:47,115 [INFO]       OK - 'Filipino Pancit Recipe' | Nonemins | 14 ingredients | 0.0 kcal | P:73.0g  C:268.0g  F:170.0g
+2026-03-17 23:15:48,615 [INFO]     [4/5] https://panlasangpinoy.com/sotanghon-overload/
+2026-03-17 23:15:49,107 [INFO]     Nutrition scraped: 0.0 kcal | P:28.0g  F:52.0g  C:38.0g  Na:846.0mg  Fiber:4.0g
+2026-03-17 23:15:49,108 [INFO]       OK - 'Sotanghon Overload' | Nonemins | 18 ingredients | 0.0 kcal | P:28.0g  C:38.0g  F:52.0g
+2026-03-17 23:15:50,609 [INFO]     [5/5] https://panlasangpinoy.com/batchoy-tagalog/
+2026-03-17 23:15:51,193 [INFO]     Nutrition scraped: 0.0 kcal | P:206.0g  F:78.0g  C:109.0g  Na:770.0mg  Fiber:10.0g
+2026-03-17 23:15:51,195 [INFO]       OK - 'Batchoy Tagalog' | Nonemins | 13 ingredients | 0.0 kcal | P:206.0g  C:109.0g  F:78.0g
+2026-03-17 23:15:52,695 [INFO] 
+  [Rice] https://panlasangpinoy.com/categories/recipes/rice-recipes/
+2026-03-17 23:15:53,128 [INFO]     [1/5] https://panlasangpinoy.com/shrimp-fried-rice-with-sausage-vietnamese-fried-rice-recipe/
+2026-03-17 23:15:53,808 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:13.0g  C:157.0g  Na:583.0mg  Fiber:5.0g
+2026-03-17 23:15:53,809 [INFO]       OK - 'Shrimp Fried Rice with Sausage (Vietnamese Fried Rice Recipe)' | Nonemins | 15 ingredients | 0.0 kcal | P:19.0g  C:157.0g  F:13.0g
+2026-03-17 23:15:55,310 [INFO]     [2/5] https://panlasangpinoy.com/bbq-chicken-with-java-rice/
+2026-03-17 23:15:55,841 [INFO]     Nutrition scraped: 0.0 kcal | P:138.0g  F:167.0g  C:388.0g  Na:9831.0mg  Fiber:11.0g
+2026-03-17 23:15:55,843 [INFO]       OK - 'BBQ Chicken with Java Rice' | Nonemins | 15 ingredients | 0.0 kcal | P:138.0g  C:388.0g  F:167.0g
+2026-03-17 23:15:57,344 [INFO]     [3/5] https://panlasangpinoy.com/egg-fried-rice/
+2026-03-17 23:15:57,924 [INFO]     Nutrition scraped: 0.0 kcal | P:13.0g  F:22.0g  C:57.0g  Na:1299.0mg  Fiber:5.0g
+2026-03-17 23:15:57,925 [INFO]       OK - 'Egg Fried Rice' | Nonemins | 11 ingredients | 0.0 kcal | P:13.0g  C:57.0g  F:22.0g
+2026-03-17 23:15:59,426 [INFO]     [4/5] https://panlasangpinoy.com/chicken-fried-rice-recipe/
+2026-03-17 23:15:59,898 [INFO]     Nutrition scraped: 0.0 kcal | P:26.0g  F:20.0g  C:63.0g  Na:1323.0mg  Fiber:5.0g
+2026-03-17 23:15:59,899 [INFO]       OK - 'Chicken Fried Rice Recipe' | Nonemins | 11 ingredients | 0.0 kcal | P:26.0g  C:63.0g  F:20.0g
+2026-03-17 23:16:01,400 [INFO]     [5/5] https://panlasangpinoy.com/pinoy-breakfast-omelet-and-bacon-garlic-fried-rice/
+2026-03-17 23:16:01,914 [INFO]     Nutrition scraped: 0.0 kcal | P:87.0g  F:177.0g  C:210.0g  Na:3232.0mg  Fiber:8.0g
+2026-03-17 23:16:01,915 [INFO]       OK - 'Pinoy Breakfast Omelet and Bacon Garlic Fried Rice' | Nonemins | 14 ingredients | 0.0 kcal | P:87.0g  C:210.0g  F:177.0g
+2026-03-17 23:16:03,416 [INFO] 
+  [Seafood] https://panlasangpinoy.com/categories/recipes/fish-recipes-recipes/
+2026-03-17 23:16:03,875 [INFO]     [1/5] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 23:16:04,380 [INFO]     Nutrition scraped: 0.0 kcal | P:1.0g  F:4.0g  C:2.0g  Na:584.0mg  Fiber:1.0g
+2026-03-17 23:16:04,382 [INFO]       OK - 'Air Fryer Tilapia' | Nonemins | 8 ingredients | 0.0 kcal | P:1.0g  C:2.0g  F:4.0g
+2026-03-17 23:16:05,882 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 23:16:06,402 [INFO]     Nutrition scraped: 0.0 kcal | P:34.0g  F:72.0g  C:36.0g  Na:228.0mg  Fiber:6.0g
+2026-03-17 23:16:06,404 [INFO]       OK - 'Ginataang Bangus' | Nonemins | 12 ingredients | 0.0 kcal | P:34.0g  C:36.0g  F:72.0g
+2026-03-17 23:16:07,905 [INFO]     [3/5] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 23:16:08,428 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:68.0g  C:59.0g  Na:1480.0mg  Fiber:19.0g
+2026-03-17 23:16:08,430 [INFO]       OK - 'Fish Pochero (Filipino Fish and Vegetable Stew)' | Nonemins | 17 ingredients | 0.0 kcal | P:19.0g  C:59.0g  F:68.0g
+2026-03-17 23:16:09,931 [INFO]     [4/5] https://panlasangpinoy.com/tulingan-bistek-braised-bullet-tuna-in-soy-sauce-and-onion/
+2026-03-17 23:16:10,439 [INFO]     Nutrition scraped: 0.0 kcal | P:49.0g  F:18.0g  C:4.0g  Na:1742.0mg  Fiber:0.5g
+2026-03-17 23:16:10,440 [INFO]       OK - 'Tulingan Bistek (Braised Bullet Tuna in Soy Sauce and Onion)' | Nonemins | 12 ingredients | 0.0 kcal | P:49.0g  C:4.0g  F:18.0g
+2026-03-17 23:16:11,941 [INFO]     [5/5] https://panlasangpinoy.com/sarciado/
+2026-03-17 23:16:12,487 [INFO]     Nutrition scraped: 0.0 kcal | P:7.0g  F:88.0g  C:9.0g  Na:76.0mg  Fiber:1.0g
+2026-03-17 23:16:12,489 [INFO]       OK - 'Sarciado' | Nonemins | 10 ingredients | 0.0 kcal | P:7.0g  C:9.0g  F:88.0g
+2026-03-17 23:16:13,990 [INFO] 
+  [Vegetable] https://panlasangpinoy.com/categories/recipes/vegetable-recipes/
+2026-03-17 23:16:14,425 [INFO]     [1/5] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 23:16:14,983 [INFO]     Nutrition scraped: 0.0 kcal | P:2.0g  F:3.0g  C:11.0g  Na:1089.0mg  Fiber:1.0g
+2026-03-17 23:16:14,985 [INFO]       OK - 'Asian Cucumber Salad' | Nonemins | 10 ingredients | 0.0 kcal | P:2.0g  C:11.0g  F:3.0g
+2026-03-17 23:16:16,487 [INFO]     [2/5] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 23:16:17,127 [INFO]     Nutrition scraped: 0.0 kcal | P:22.0g  F:5.0g  C:14.0g  Na:1145.0mg  Fiber:3.0g
+2026-03-17 23:16:17,129 [INFO]       OK - 'Shrimp and Broccoli Stir Fry' | Nonemins | 17 ingredients | 0.0 kcal | P:22.0g  C:14.0g  F:5.0g
+2026-03-17 23:16:18,630 [INFO]     [3/5] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 23:16:19,161 [INFO]     Nutrition scraped: 0.0 kcal | P:20.0g  F:13.0g  C:37.0g  Na:442.0mg  Fiber:8.0g
+2026-03-17 23:16:19,162 [INFO]       OK - 'Chop Suey Recipe' | Nonemins | 19 ingredients | 0.0 kcal | P:20.0g  C:37.0g  F:13.0g
+2026-03-17 23:16:20,663 [INFO]     [4/5] https://panlasangpinoy.com/ginisang-sitaw-with-bell-pepper/
+2026-03-17 23:16:21,539 [INFO]     Nutrition scraped: 0.0 kcal | P:10.0g  F:21.0g  C:30.0g  Na:616.0mg  Fiber:9.0g
+2026-03-17 23:16:21,540 [INFO]       OK - 'Ginisang Sitaw with Bell Pepper' | Nonemins | 12 ingredients | 0.0 kcal | P:10.0g  C:30.0g  F:21.0g
+2026-03-17 23:16:23,043 [INFO]     [5/5] https://panlasangpinoy.com/ginisang-monggo-with-kalabasa/
+2026-03-17 23:16:23,529 [INFO]     Nutrition scraped: 0.0 kcal | P:23.0g  F:10.0g  C:60.0g  Na:828.0mg  Fiber:13.0g
+2026-03-17 23:16:23,530 [INFO]       OK - 'Ginisang Monggo with Kalabasa' | Nonemins | 14 ingredients | 0.0 kcal | P:23.0g  C:60.0g  F:10.0g
+2026-03-17 23:16:25,031 [INFO] 
+  [Ginataan] https://panlasangpinoy.com/categories/recipes/ginataan-recipes/
+2026-03-17 23:16:25,478 [INFO]     [1/5] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 23:16:25,962 [INFO]     Nutrition scraped: 0.0 kcal | P:6.0g  F:65.0g  C:19.0g  Na:948.0mg  Fiber:6.0g
+2026-03-17 23:16:25,963 [INFO]       OK - 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | Nonemins | 14 ingredients | 0.0 kcal | P:6.0g  C:19.0g  F:65.0g
+2026-03-17 23:16:27,464 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-kalabasa/
+2026-03-17 23:16:28,195 [INFO]     Nutrition scraped: 0.0 kcal | P:149.0g  F:513.0g  C:283.0g  Na:1548.0mg  Fiber:72.0g
+2026-03-17 23:16:28,197 [INFO]       OK - 'Ginataang Kalabasa' | Nonemins | 10 ingredients | 0.0 kcal | P:149.0g  C:283.0g  F:513.0g
+2026-03-17 23:16:29,698 [INFO]     [3/5] https://panlasangpinoy.com/chicken-gizzard-ginataan/
+2026-03-17 23:16:30,244 [INFO]     Nutrition scraped: 0.0 kcal | P:67.0g  F:46.0g  C:9.0g  Na:530.0mg  Fiber:1.0g
+2026-03-17 23:16:30,245 [INFO]       OK - 'Chicken Gizzard Ginataan' | Nonemins | 11 ingredients | 0.0 kcal | P:67.0g  C:9.0g  F:46.0g
+2026-03-17 23:16:31,746 [INFO]     [4/5] https://panlasangpinoy.com/fish-in-coconut-milk-with-pineapple-filipino-fish-stew/
+2026-03-17 23:16:32,213 [INFO]     Nutrition scraped: 0.0 kcal | P:4.0g  F:117.0g  C:38.0g  Na:2350.0mg  Fiber:6.0g
+2026-03-17 23:16:32,214 [INFO]       OK - 'Fish in Coconut Milk with Pineapple (Filipino Fish Stew)' | Nonemins | 12 ingredients | 0.0 kcal | P:4.0g  C:38.0g  F:117.0g
+2026-03-17 23:16:33,715 [INFO]     [5/5] https://panlasangpinoy.com/chicken-gising-gising/
+2026-03-17 23:16:34,202 [INFO]     Nutrition scraped: 0.0 kcal | P:53.0g  F:50.0g  C:21.0g  Na:325.0mg  Fiber:1.0g
+2026-03-17 23:16:34,203 [INFO]       OK - 'Chicken Gising-gising' | Nonemins | 11 ingredients | 0.0 kcal | P:53.0g  C:21.0g  F:50.0g
+2026-03-17 23:16:35,704 [INFO] 
+Extract complete - 50 raw records.
+
+2026-03-17 23:16:35,704 [INFO] =======================================================
+2026-03-17 23:16:35,705 [INFO] PHASE 2 - TRANSFORM: Cleaning & enriching data...
+2026-03-17 23:16:35,705 [INFO] =======================================================
+2026-03-17 23:16:35,727 [INFO]   Raw records: 50
+2026-03-17 23:16:35,750 [INFO]   After dedup: 48 (removed 2 duplicates)
+2026-03-17 23:38:56,806 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 23:38:56,807 [INFO] =======================================================
+2026-03-17 23:38:56,808 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 23:38:56,809 [INFO] =======================================================
+2026-03-17 23:38:56,809 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 23:38:57,276 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:38:57,756 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:38:57,758 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | 13 ingredients | 0.0 kcal
+2026-03-17 23:38:59,258 [INFO]     [2/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:38:59,739 [INFO]     Nutrition scraped: 0.0 kcal | P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:38:59,741 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | 16 ingredients | 0.0 kcal
+2026-03-17 23:39:01,241 [INFO]     [3/5] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 23:39:01,742 [INFO]     Nutrition scraped: 0.0 kcal | P:40.0g  F:104.0g  C:6.0g  Na:1356.0mg  Fiber:1.0g
+2026-03-17 23:39:01,743 [INFO]       OK - 'CPA (Chicken Pork Adobo)' | Nonemins | 9 ingredients | 0.0 kcal
+2026-03-17 23:39:03,244 [INFO]     [4/5] https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+2026-03-17 23:39:03,734 [INFO]     Nutrition scraped: 0.0 kcal | P:44.0g  F:44.0g  C:4.0g  Na:1317.0mg  Fiber:0.0g
+2026-03-17 23:39:03,737 [INFO]       OK - 'Filipino Chicken Adobo Recipe' | Nonemins | 10 ingredients | 0.0 kcal
+2026-03-17 23:39:05,238 [INFO]     [5/5] https://panlasangpinoy.com/braised-pork-belly-with-potato-and-peppers/
+2026-03-17 23:39:05,774 [INFO]     Nutrition scraped: 0.0 kcal | P:31.0g  F:160.0g  C:10.0g  Na:1445.0mg  Fiber:1.0g
+2026-03-17 23:39:05,776 [INFO]       OK - 'Braised Pork Belly with Potato and Peppers' | Nonemins | 13 ingredients | 0.0 kcal
+2026-03-17 23:39:07,276 [INFO] 
+  [Sinigang] https://panlasangpinoy.com/categories/recipes/sinigang-recipes/
+2026-03-17 23:39:07,798 [INFO]     [1/5] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 23:39:08,491 [INFO]     Nutrition scraped: 0.0 kcal | P:297.0g  F:151.0g  C:141.0g  Na:3964.0mg  Fiber:49.0g
+2026-03-17 23:39:08,493 [INFO]       OK - 'Sinigang na Sardinas' | Nonemins | 16 ingredients | 0.0 kcal
+2026-03-17 23:39:09,994 [INFO]     [2/5] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 23:39:10,716 [INFO]     Nutrition scraped: 0.0 kcal | P:46.0g  F:4.0g  C:4.0g  Na:134.0mg  Fiber:1.0g
+2026-03-17 23:39:10,720 [INFO]       OK - 'Kusido Recipe' | Nonemins | 9 ingredients | 0.0 kcal
+2026-03-17 23:39:12,221 [INFO]     [3/5] https://panlasangpinoy.com/sinigang-sa-miso/
+2026-03-17 23:39:12,741 [INFO]     Nutrition scraped: 0.0 kcal | P:53.0g  F:16.0g  C:26.0g  Na:1657.0mg  Fiber:9.0g
+2026-03-17 23:39:12,742 [INFO]       OK - 'Sinigang Sa Miso' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:39:14,243 [INFO]     [4/5] https://panlasangpinoy.com/lechon-sinigang/
+2026-03-17 23:39:14,765 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:953.0g  C:124.0g  Na:304.0mg  Fiber:48.0g
+2026-03-17 23:39:14,766 [INFO]       OK - 'Lechon Sinigang' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:39:16,267 [INFO]     [5/5] https://panlasangpinoy.com/how-to-cook-sinigang-na-bangus/
+2026-03-17 23:39:16,808 [INFO]     Nutrition scraped: 0.0 kcal | P:383.0g  F:136.0g  C:118.0g  Na:6691.0mg  Fiber:37.0g
+2026-03-17 23:39:16,810 [INFO]       OK - 'How to Cook Sinigang na Bangus' | Nonemins | 23 ingredients | 0.0 kcal
+2026-03-17 23:39:18,311 [INFO] 
+  [Chicken] https://panlasangpinoy.com/categories/recipes/chicken-recipes/
+2026-03-17 23:39:18,775 [INFO]     [1/5] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 23:39:19,304 [INFO]     Nutrition scraped: 0.0 kcal | P:12.0g  F:120.0g  C:63.0g  Na:111.0mg  Fiber:2.0g
+2026-03-17 23:39:19,305 [INFO]       OK - 'Crispy Fried Chicken Thighs' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:39:20,806 [INFO]     [2/5] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 23:39:21,385 [INFO]     Nutrition scraped: 0.0 kcal | P:35.0g  F:50.0g  C:91.0g  Na:1134.0mg  Fiber:6.0g
+2026-03-17 23:39:21,387 [INFO]       OK - 'Creamy Garlic Parmesan Chicken Pasta Recipe' | Nonemins | 17 ingredients | 0.0 kcal
+2026-03-17 23:39:22,888 [INFO]     [3/5] https://panlasangpinoy.com/chicken-sotanghon-soup-with-patola/
+2026-03-17 23:39:23,687 [INFO]     Nutrition scraped: 0.0 kcal | P:23.0g  F:24.0g  C:23.0g  Na:335.0mg  Fiber:1.0g
+2026-03-17 23:39:23,688 [INFO]       OK - 'Chicken Sotanghon Soup with Patola' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:39:25,189 [INFO]     [4/5] https://panlasangpinoy.com/marry-me-chicken-pasta/
+2026-03-17 23:39:25,704 [INFO]     Nutrition scraped: 0.0 kcal | P:29.0g  F:31.0g  C:67.0g  Na:1004.0mg  Fiber:4.0g
+2026-03-17 23:39:25,706 [INFO]       OK - 'Marry Me Chicken Pasta' | Nonemins | 20 ingredients | 0.0 kcal
+2026-03-17 23:39:27,207 [INFO]     [5/5] https://panlasangpinoy.com/salted-egg-chicken/
+2026-03-17 23:39:27,730 [INFO]     Nutrition scraped: 0.0 kcal | P:33.0g  F:170.0g  C:31.0g  Na:242.0mg  Fiber:1.0g
+2026-03-17 23:39:27,731 [INFO]       OK - 'Salted Egg Chicken' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:39:29,232 [INFO] 
+  [Pork] https://panlasangpinoy.com/categories/recipes/pork-recipes/
+2026-03-17 23:39:29,653 [INFO]     [1/5] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:39:30,248 [INFO]     Nutrition scraped: 0.0 kcal | P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:39:30,250 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | 13 ingredients | 0.0 kcal
+2026-03-17 23:39:31,750 [INFO]     [2/5] https://panlasangpinoy.com/honey-garlic-pork-chops/
+2026-03-17 23:39:32,270 [INFO]     Nutrition scraped: 0.0 kcal | P:38.0g  F:25.0g  C:26.0g  Na:980.0mg  Fiber:1.0g
+2026-03-17 23:39:32,271 [INFO]       OK - 'Honey Garlic Pork Chops' | Nonemins | 22 ingredients | 0.0 kcal
+2026-03-17 23:39:33,772 [INFO]     [3/5] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:39:34,317 [INFO]     Nutrition scraped: 0.0 kcal | P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:39:34,318 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | 16 ingredients | 0.0 kcal
+2026-03-17 23:39:35,819 [INFO]     [4/5] https://panlasangpinoy.com/fried-pork-belly-liempo/
+2026-03-17 23:39:36,315 [INFO]     Nutrition scraped: 0.0 kcal | P:27.0g  F:167.0g  C:19.0g  Na:210.0mg  Fiber:1.0g
+2026-03-17 23:39:36,316 [INFO]       OK - 'Fried Pork Belly Liempo' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:39:37,817 [INFO]     [5/5] https://panlasangpinoy.com/adobong-isaw-ng-baboy-tumbong-recipe/
+2026-03-17 23:39:38,337 [INFO]     Nutrition scraped: 0.0 kcal | P:59.0g  F:27.0g  C:8.0g  Na:6022.0mg  Fiber:1.0g
+2026-03-17 23:39:38,338 [INFO]       OK - 'Adobong Isaw ng Baboy (Tumbong Recipe)' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:39:39,839 [INFO] 
+  [Beef] https://panlasangpinoy.com/categories/recipes/beef-recipes/
+2026-03-17 23:39:40,262 [INFO]     [1/5] https://panlasangpinoy.com/garlic-pepper-beef-in-mushroom-gravy/
+2026-03-17 23:39:40,761 [INFO]     Nutrition scraped: 0.0 kcal | P:38.0g  F:24.0g  C:12.0g  Na:1180.0mg  Fiber:2.0g
+2026-03-17 23:39:40,762 [INFO]       OK - 'Garlic Pepper Beef in Mushroom Gravy' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:39:42,263 [INFO]     [2/5] https://panlasangpinoy.com/caldereta/
+2026-03-17 23:39:42,791 [INFO]     Nutrition scraped: 0.0 kcal | P:469.0g  F:895.0g  C:112.0g  Na:12072.0mg  Fiber:31.0g
+2026-03-17 23:39:42,793 [INFO]       OK - 'Caldereta' | Nonemins | 20 ingredients | 0.0 kcal
+2026-03-17 23:39:44,293 [INFO]     [3/5] https://panlasangpinoy.com/retiro-beef-pares-with-chicharon-bulaklak/
+2026-03-17 23:39:44,796 [INFO]     Nutrition scraped: 0.0 kcal | P:117.0g  F:248.0g  C:114.0g  Na:7128.0mg  Fiber:2.0g
+2026-03-17 23:39:44,797 [INFO]       OK - 'Retiro Beef Pares with Chicharon Bulaklak' | Nonemins | 19 ingredients | 0.0 kcal
+2026-03-17 23:39:46,298 [INFO]     [4/5] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 23:39:46,838 [INFO]     Nutrition scraped: 0.0 kcal | P:31.0g  F:19.0g  C:22.0g  Na:1176.0mg  Fiber:6.0g
+2026-03-17 23:39:46,839 [INFO]       OK - 'Beef Chop Suey' | Nonemins | 18 ingredients | 0.0 kcal
+2026-03-17 23:39:48,340 [INFO]     [5/5] https://panlasangpinoy.com/batangas-kaldereta/
+2026-03-17 23:39:48,843 [INFO]     Nutrition scraped: 0.0 kcal | P:297.0g  F:211.0g  C:63.0g  Na:7460.0mg  Fiber:4.0g
+2026-03-17 23:39:48,845 [INFO]       OK - 'Batangas Kaldereta' | Nonemins | 17 ingredients | 0.0 kcal
+2026-03-17 23:39:50,345 [INFO] 
+  [Noodles] https://panlasangpinoy.com/categories/recipes/noodle-recipes/
+2026-03-17 23:39:50,777 [INFO]     [1/5] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 23:39:51,269 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:37.0g  C:30.0g  Na:963.0mg  Fiber:6.0g
+2026-03-17 23:39:51,270 [INFO]       OK - 'Curry Noodles' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:39:52,771 [INFO]     [2/5] https://panlasangpinoy.com/pancit-recipe/
+2026-03-17 23:39:53,294 [INFO]     Nutrition scraped: 0.0 kcal | P:34.0g  F:60.0g  C:92.0g  Na:1313.0mg  Fiber:8.0g
+2026-03-17 23:39:53,295 [INFO]       OK - 'Pancit Recipe' | Nonemins | 18 ingredients | 0.0 kcal
+2026-03-17 23:39:54,796 [INFO]     [3/5] https://panlasangpinoy.com/filipino-pancit/
+2026-03-17 23:39:55,293 [INFO]     Nutrition scraped: 0.0 kcal | P:73.0g  F:170.0g  C:268.0g  Na:7299.0mg  Fiber:33.0g
+2026-03-17 23:39:55,294 [INFO]       OK - 'Filipino Pancit Recipe' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:39:56,794 [INFO]     [4/5] https://panlasangpinoy.com/sotanghon-overload/
+2026-03-17 23:39:57,311 [INFO]     Nutrition scraped: 0.0 kcal | P:28.0g  F:52.0g  C:38.0g  Na:846.0mg  Fiber:4.0g
+2026-03-17 23:39:57,312 [INFO]       OK - 'Sotanghon Overload' | Nonemins | 18 ingredients | 0.0 kcal
+2026-03-17 23:39:58,813 [INFO]     [5/5] https://panlasangpinoy.com/batchoy-tagalog/
+2026-03-17 23:39:59,351 [INFO]     Nutrition scraped: 0.0 kcal | P:206.0g  F:78.0g  C:109.0g  Na:770.0mg  Fiber:10.0g
+2026-03-17 23:39:59,352 [INFO]       OK - 'Batchoy Tagalog' | Nonemins | 13 ingredients | 0.0 kcal
+2026-03-17 23:40:00,853 [INFO] 
+  [Rice] https://panlasangpinoy.com/categories/recipes/rice-recipes/
+2026-03-17 23:40:01,268 [INFO]     [1/5] https://panlasangpinoy.com/shrimp-fried-rice-with-sausage-vietnamese-fried-rice-recipe/
+2026-03-17 23:40:02,199 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:13.0g  C:157.0g  Na:583.0mg  Fiber:5.0g
+2026-03-17 23:40:02,201 [INFO]       OK - 'Shrimp Fried Rice with Sausage (Vietnamese Fried Rice Recipe)' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:40:03,701 [INFO]     [2/5] https://panlasangpinoy.com/bbq-chicken-with-java-rice/
+2026-03-17 23:40:04,201 [INFO]     Nutrition scraped: 0.0 kcal | P:138.0g  F:167.0g  C:388.0g  Na:9831.0mg  Fiber:11.0g
+2026-03-17 23:40:04,203 [INFO]       OK - 'BBQ Chicken with Java Rice' | Nonemins | 15 ingredients | 0.0 kcal
+2026-03-17 23:40:05,704 [INFO]     [3/5] https://panlasangpinoy.com/egg-fried-rice/
+2026-03-17 23:40:06,226 [INFO]     Nutrition scraped: 0.0 kcal | P:13.0g  F:22.0g  C:57.0g  Na:1299.0mg  Fiber:5.0g
+2026-03-17 23:40:06,228 [INFO]       OK - 'Egg Fried Rice' | Nonemins | 11 ingredients | 0.0 kcal
+2026-03-17 23:40:07,729 [INFO]     [4/5] https://panlasangpinoy.com/chicken-fried-rice-recipe/
+2026-03-17 23:40:08,205 [INFO]     Nutrition scraped: 0.0 kcal | P:26.0g  F:20.0g  C:63.0g  Na:1323.0mg  Fiber:5.0g
+2026-03-17 23:40:08,207 [INFO]       OK - 'Chicken Fried Rice Recipe' | Nonemins | 11 ingredients | 0.0 kcal
+2026-03-17 23:40:09,707 [INFO]     [5/5] https://panlasangpinoy.com/pinoy-breakfast-omelet-and-bacon-garlic-fried-rice/
+2026-03-17 23:40:10,350 [INFO]     Nutrition scraped: 0.0 kcal | P:87.0g  F:177.0g  C:210.0g  Na:3232.0mg  Fiber:8.0g
+2026-03-17 23:40:10,352 [INFO]       OK - 'Pinoy Breakfast Omelet and Bacon Garlic Fried Rice' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:40:11,852 [INFO] 
+  [Seafood] https://panlasangpinoy.com/categories/recipes/fish-recipes-recipes/
+2026-03-17 23:40:12,298 [INFO]     [1/5] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 23:40:12,905 [INFO]     Nutrition scraped: 0.0 kcal | P:1.0g  F:4.0g  C:2.0g  Na:584.0mg  Fiber:1.0g
+2026-03-17 23:40:12,906 [INFO]       OK - 'Air Fryer Tilapia' | Nonemins | 8 ingredients | 0.0 kcal
+2026-03-17 23:40:14,407 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 23:40:14,918 [INFO]     Nutrition scraped: 0.0 kcal | P:34.0g  F:72.0g  C:36.0g  Na:228.0mg  Fiber:6.0g
+2026-03-17 23:40:14,919 [INFO]       OK - 'Ginataang Bangus' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:40:16,420 [INFO]     [3/5] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 23:40:16,931 [INFO]     Nutrition scraped: 0.0 kcal | P:19.0g  F:68.0g  C:59.0g  Na:1480.0mg  Fiber:19.0g
+2026-03-17 23:40:16,933 [INFO]       OK - 'Fish Pochero (Filipino Fish and Vegetable Stew)' | Nonemins | 17 ingredients | 0.0 kcal
+2026-03-17 23:40:18,434 [INFO]     [4/5] https://panlasangpinoy.com/tulingan-bistek-braised-bullet-tuna-in-soy-sauce-and-onion/
+2026-03-17 23:40:19,021 [INFO]     Nutrition scraped: 0.0 kcal | P:49.0g  F:18.0g  C:4.0g  Na:1742.0mg  Fiber:0.5g
+2026-03-17 23:40:19,023 [INFO]       OK - 'Tulingan Bistek (Braised Bullet Tuna in Soy Sauce and Onion)' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:40:20,524 [INFO]     [5/5] https://panlasangpinoy.com/sarciado/
+2026-03-17 23:40:21,079 [INFO]     Nutrition scraped: 0.0 kcal | P:7.0g  F:88.0g  C:9.0g  Na:76.0mg  Fiber:1.0g
+2026-03-17 23:40:21,080 [INFO]       OK - 'Sarciado' | Nonemins | 10 ingredients | 0.0 kcal
+2026-03-17 23:40:22,581 [INFO] 
+  [Vegetable] https://panlasangpinoy.com/categories/recipes/vegetable-recipes/
+2026-03-17 23:40:23,044 [INFO]     [1/5] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 23:40:23,969 [INFO]     Nutrition scraped: 0.0 kcal | P:2.0g  F:3.0g  C:11.0g  Na:1089.0mg  Fiber:1.0g
+2026-03-17 23:40:23,971 [INFO]       OK - 'Asian Cucumber Salad' | Nonemins | 10 ingredients | 0.0 kcal
+2026-03-17 23:40:25,471 [INFO]     [2/5] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 23:40:25,983 [INFO]     Nutrition scraped: 0.0 kcal | P:22.0g  F:5.0g  C:14.0g  Na:1145.0mg  Fiber:3.0g
+2026-03-17 23:40:25,984 [INFO]       OK - 'Shrimp and Broccoli Stir Fry' | Nonemins | 17 ingredients | 0.0 kcal
+2026-03-17 23:40:27,485 [INFO]     [3/5] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 23:40:28,015 [INFO]     Nutrition scraped: 0.0 kcal | P:20.0g  F:13.0g  C:37.0g  Na:442.0mg  Fiber:8.0g
+2026-03-17 23:40:28,016 [INFO]       OK - 'Chop Suey Recipe' | Nonemins | 19 ingredients | 0.0 kcal
+2026-03-17 23:40:29,517 [INFO]     [4/5] https://panlasangpinoy.com/ginisang-sitaw-with-bell-pepper/
+2026-03-17 23:40:30,029 [INFO]     Nutrition scraped: 0.0 kcal | P:10.0g  F:21.0g  C:30.0g  Na:616.0mg  Fiber:9.0g
+2026-03-17 23:40:30,031 [INFO]       OK - 'Ginisang Sitaw with Bell Pepper' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:40:31,532 [INFO]     [5/5] https://panlasangpinoy.com/ginisang-monggo-with-kalabasa/
+2026-03-17 23:40:32,078 [INFO]     Nutrition scraped: 0.0 kcal | P:23.0g  F:10.0g  C:60.0g  Na:828.0mg  Fiber:13.0g
+2026-03-17 23:40:32,080 [INFO]       OK - 'Ginisang Monggo with Kalabasa' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:40:33,581 [INFO] 
+  [Ginataan] https://panlasangpinoy.com/categories/recipes/ginataan-recipes/
+2026-03-17 23:40:34,065 [INFO]     [1/5] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 23:40:34,527 [INFO]     Nutrition scraped: 0.0 kcal | P:6.0g  F:65.0g  C:19.0g  Na:948.0mg  Fiber:6.0g
+2026-03-17 23:40:34,529 [INFO]       OK - 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | Nonemins | 14 ingredients | 0.0 kcal
+2026-03-17 23:40:36,030 [INFO]     [2/5] https://panlasangpinoy.com/ginataang-kalabasa/
+2026-03-17 23:40:37,022 [INFO]     Nutrition scraped: 0.0 kcal | P:149.0g  F:513.0g  C:283.0g  Na:1548.0mg  Fiber:72.0g
+2026-03-17 23:40:37,024 [INFO]       OK - 'Ginataang Kalabasa' | Nonemins | 10 ingredients | 0.0 kcal
+2026-03-17 23:40:38,524 [INFO]     [3/5] https://panlasangpinoy.com/chicken-gizzard-ginataan/
+2026-03-17 23:40:39,038 [INFO]     Nutrition scraped: 0.0 kcal | P:67.0g  F:46.0g  C:9.0g  Na:530.0mg  Fiber:1.0g
+2026-03-17 23:40:39,039 [INFO]       OK - 'Chicken Gizzard Ginataan' | Nonemins | 11 ingredients | 0.0 kcal
+2026-03-17 23:40:40,539 [INFO]     [4/5] https://panlasangpinoy.com/fish-in-coconut-milk-with-pineapple-filipino-fish-stew/
+2026-03-17 23:40:41,076 [INFO]     Nutrition scraped: 0.0 kcal | P:4.0g  F:117.0g  C:38.0g  Na:2350.0mg  Fiber:6.0g
+2026-03-17 23:40:41,077 [INFO]       OK - 'Fish in Coconut Milk with Pineapple (Filipino Fish Stew)' | Nonemins | 12 ingredients | 0.0 kcal
+2026-03-17 23:40:42,578 [INFO]     [5/5] https://panlasangpinoy.com/chicken-gising-gising/
+2026-03-17 23:40:43,150 [INFO]     Nutrition scraped: 0.0 kcal | P:53.0g  F:50.0g  C:21.0g  Na:325.0mg  Fiber:1.0g
+2026-03-17 23:40:43,152 [INFO]       OK - 'Chicken Gising-gising' | Nonemins | 11 ingredients | 0.0 kcal
+2026-03-17 23:40:44,653 [INFO] 
+Extract complete - 50 raw records.
+
+2026-03-17 23:40:44,653 [INFO] =======================================================
+2026-03-17 23:40:44,653 [INFO] PHASE 2 - TRANSFORM: Cleaning & enriching data...
+2026-03-17 23:40:44,653 [INFO] =======================================================
+2026-03-17 23:40:44,655 [INFO]   Raw records: 50
+2026-03-17 23:40:44,663 [INFO]   After dedup: 48 (removed 2 duplicates)
+2026-03-17 23:40:44,676 [INFO]   Filled 48 missing prep times with median/default (45 mins)
+2026-03-17 23:40:44,676 [INFO]   After quality filter: 48 (removed 0 junk rows)
+2026-03-17 23:40:44,701 [INFO] 
+  Final clean records: 48
+
+2026-03-17 23:40:44,702 [INFO] =======================================================
+2026-03-17 23:40:44,702 [INFO] PHASE 3 - LOAD: Writing to warehouse...
+2026-03-17 23:40:44,703 [INFO] =======================================================
+2026-03-17 23:40:44,724 [INFO]   CSV saved -> filipino_recipes_clean.csv
+2026-03-17 23:40:44,790 [INFO]   SQLite warehouse updated -> filipino_food_warehouse.db
+2026-03-17 23:40:44,790 [INFO] 
+  SUCCESS - 48 recipes loaded.
+
+2026-03-17 23:40:44,791 [INFO] ETL PIPELINE COMPLETE in 107.98s
+2026-03-17 23:51:37,323 [INFO] ETL PIPELINE STARTED
+
+2026-03-17 23:51:37,324 [INFO] =======================================================
+2026-03-17 23:51:37,324 [INFO] PHASE 1 - EXTRACT: Scraping Panlasang Pinoy...
+2026-03-17 23:51:37,324 [INFO] =======================================================
+2026-03-17 23:51:37,324 [INFO] 
+  [Adobo] https://panlasangpinoy.com/categories/recipes/adobo-recipes/
+2026-03-17 23:51:38,064 [INFO]     [1/10] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:51:38,627 [INFO]     Nutrition scraped: P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:51:38,629 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | Protein: 32.0g
+2026-03-17 23:51:40,130 [INFO]     [2/10] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:51:40,622 [INFO]     Nutrition scraped: P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:51:40,624 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | Protein: 100.0g
+2026-03-17 23:51:42,124 [INFO]     [3/10] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 23:51:42,590 [INFO]     Nutrition scraped: P:40.0g  F:104.0g  C:6.0g  Na:1356.0mg  Fiber:1.0g
+2026-03-17 23:51:42,591 [INFO]       OK - 'CPA (Chicken Pork Adobo)' | Nonemins | Protein: 40.0g
+2026-03-17 23:51:44,093 [INFO]     [4/10] https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+2026-03-17 23:51:44,604 [INFO]     Nutrition scraped: P:44.0g  F:44.0g  C:4.0g  Na:1317.0mg  Fiber:0.0g
+2026-03-17 23:51:44,606 [INFO]       OK - 'Filipino Chicken Adobo Recipe' | Nonemins | Protein: 44.0g
+2026-03-17 23:51:46,107 [INFO]     [5/10] https://panlasangpinoy.com/braised-pork-belly-with-potato-and-peppers/
+2026-03-17 23:51:46,574 [INFO]     Nutrition scraped: P:31.0g  F:160.0g  C:10.0g  Na:1445.0mg  Fiber:1.0g
+2026-03-17 23:51:46,576 [INFO]       OK - 'Braised Pork Belly with Potato and Peppers' | Nonemins | Protein: 31.0g
+2026-03-17 23:51:48,077 [INFO]     [6/10] https://panlasangpinoy.com/pork-belly-with-boiled-eggs-in-oyster-sauce/
+2026-03-17 23:51:48,662 [INFO]     Nutrition scraped: P:167.0g  F:803.0g  C:62.0g  Na:6214.0mg  Fiber:7.0g
+2026-03-17 23:51:48,663 [INFO]       OK - 'Pork Belly with Boiled Eggs in Oyster Sauce' | Nonemins | Protein: 167.0g
+2026-03-17 23:51:50,164 [INFO]     [7/10] https://panlasangpinoy.com/how-to-cook-chicken-adobo-using-boneless-chicken/
+2026-03-17 23:51:50,660 [INFO]     Nutrition scraped: P:40.0g  F:38.0g  C:8.0g  Na:1466.0mg  Fiber:1.0g
+2026-03-17 23:51:50,661 [INFO]       OK - 'How to Cook Chicken Adobo Using Boneless Chicken' | Nonemins | Protein: 40.0g
+2026-03-17 23:51:52,164 [INFO]     [8/10] https://panlasangpinoy.com/kakaibang-chicken-adobo/
+2026-03-17 23:51:52,930 [INFO]     Nutrition scraped: P:57.0g  F:60.0g  C:22.0g  Na:1384.0mg  Fiber:1.0g
+2026-03-17 23:51:52,931 [INFO]       OK - 'Kakaibang Chicken Adobo' | Nonemins | Protein: 57.0g
+2026-03-17 23:51:54,432 [INFO]     [9/10] https://panlasangpinoy.com/tastylicious-adobong-pusit-recipe/
+2026-03-17 23:51:54,951 [INFO]     Nutrition scraped: P:46.0g  F:12.0g  C:15.0g  Na:1422.0mg  Fiber:1.0g
+2026-03-17 23:51:54,952 [INFO]       OK - 'Tastylicious Adobong Pusit Recipe' | Nonemins | Protein: 46.0g
+2026-03-17 23:51:56,453 [INFO]     [10/10] https://panlasangpinoy.com/not-your-ordinary-chicken-adobo/
+2026-03-17 23:51:56,966 [INFO]     Nutrition scraped: P:56.0g  F:56.0g  C:10.0g  Na:1718.0mg  Fiber:1.0g
+2026-03-17 23:51:56,967 [INFO]       OK - 'Not Your Ordinary Chicken Adobo' | Nonemins | Protein: 56.0g
+2026-03-17 23:51:58,468 [INFO] 
+  [Sinigang] https://panlasangpinoy.com/categories/recipes/sinigang-recipes/
+2026-03-17 23:51:58,898 [INFO]     [1/10] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 23:51:59,480 [INFO]     Nutrition scraped: P:297.0g  F:151.0g  C:141.0g  Na:3964.0mg  Fiber:49.0g
+2026-03-17 23:51:59,481 [INFO]       OK - 'Sinigang na Sardinas' | Nonemins | Protein: 297.0g
+2026-03-17 23:52:00,983 [INFO]     [2/10] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 23:52:01,490 [INFO]     Nutrition scraped: P:46.0g  F:4.0g  C:4.0g  Na:134.0mg  Fiber:1.0g
+2026-03-17 23:52:01,491 [INFO]       OK - 'Kusido Recipe' | Nonemins | Protein: 46.0g
+2026-03-17 23:52:02,992 [INFO]     [3/10] https://panlasangpinoy.com/sinigang-sa-miso/
+2026-03-17 23:52:03,467 [INFO]     Nutrition scraped: P:53.0g  F:16.0g  C:26.0g  Na:1657.0mg  Fiber:9.0g
+2026-03-17 23:52:03,468 [INFO]       OK - 'Sinigang Sa Miso' | Nonemins | Protein: 53.0g
+2026-03-17 23:52:04,969 [INFO]     [4/10] https://panlasangpinoy.com/lechon-sinigang/
+2026-03-17 23:52:05,518 [INFO]     Nutrition scraped: P:32.0g  F:953.0g  C:124.0g  Na:304.0mg  Fiber:48.0g
+2026-03-17 23:52:05,519 [INFO]       OK - 'Lechon Sinigang' | Nonemins | Protein: 32.0g
+2026-03-17 23:52:07,020 [INFO]     [5/10] https://panlasangpinoy.com/how-to-cook-sinigang-na-bangus/
+2026-03-17 23:52:07,523 [INFO]     Nutrition scraped: P:383.0g  F:136.0g  C:118.0g  Na:6691.0mg  Fiber:37.0g
+2026-03-17 23:52:07,524 [INFO]       OK - 'How to Cook Sinigang na Bangus' | Nonemins | Protein: 383.0g
+2026-03-17 23:52:09,025 [INFO]     [6/10] https://panlasangpinoy.com/fish-sinigang-recipe/
+2026-03-17 23:52:09,547 [INFO]     Nutrition scraped: P:42.0g  F:13.0g  C:14.0g  Na:248.0mg  Fiber:5.0g
+2026-03-17 23:52:09,549 [INFO]       OK - 'Fish Sinigang Recipe' | Nonemins | Protein: 42.0g
+2026-03-17 23:52:11,049 [INFO]     [7/10] https://panlasangpinoy.com/killer-crispy-sinigang/
+2026-03-17 23:52:11,512 [INFO]     Nutrition scraped: P:27.0g  F:233.0g  C:23.0g  Na:530.0mg  Fiber:10.0g
+2026-03-17 23:52:11,514 [INFO]       OK - 'Killer Crispy Sinigang' | Nonemins | Protein: 27.0g
+2026-03-17 23:52:13,014 [INFO]     [8/10] https://panlasangpinoy.com/pork-sinigang-na-baboy-recipe/
+2026-03-17 23:52:13,557 [INFO]     Nutrition scraped: P:29.0g  F:121.0g  C:91.0g  Na:175.0mg  Fiber:13.0g
+2026-03-17 23:52:13,558 [INFO]       OK - 'Sinigang' | Nonemins | Protein: 29.0g
+2026-03-17 23:52:15,059 [INFO]     [9/10] https://panlasangpinoy.com/pork-and-chicken-sinigang/
+2026-03-17 23:52:15,552 [INFO]     Nutrition scraped: P:27.0g  F:57.0g  C:43.0g  Na:130.0mg  Fiber:13.0g
+2026-03-17 23:52:15,554 [INFO]       OK - 'Pork and Chicken Sinigang' | Nonemins | Protein: 27.0g
+2026-03-17 23:52:17,054 [INFO]     [10/10] https://panlasangpinoy.com/chicknigang-recipe/
+2026-03-17 23:52:17,533 [INFO]     Nutrition scraped: P:177.0g  F:180.0g  C:39.0g  Na:1700.0mg  Fiber:12.0g
+2026-03-17 23:52:17,535 [INFO]       OK - 'Chicknigang Recipe' | Nonemins | Protein: 177.0g
+2026-03-17 23:52:19,036 [INFO] 
+  [Chicken] https://panlasangpinoy.com/categories/recipes/chicken-recipes/
+2026-03-17 23:52:19,471 [INFO]     [1/10] https://panlasangpinoy.com/crispy-fried-chicken-thighs/
+2026-03-17 23:52:19,975 [INFO]     Nutrition scraped: P:12.0g  F:120.0g  C:63.0g  Na:111.0mg  Fiber:2.0g
+2026-03-17 23:52:19,977 [INFO]       OK - 'Crispy Fried Chicken Thighs' | Nonemins | Protein: 12.0g
+2026-03-17 23:52:21,477 [INFO]     [2/10] https://panlasangpinoy.com/creamy-garlic-parmesan-chicken-pasta-recipe/
+2026-03-17 23:52:22,001 [INFO]     Nutrition scraped: P:35.0g  F:50.0g  C:91.0g  Na:1134.0mg  Fiber:6.0g
+2026-03-17 23:52:22,003 [INFO]       OK - 'Creamy Garlic Parmesan Chicken Pasta Recipe' | Nonemins | Protein: 35.0g
+2026-03-17 23:52:23,504 [INFO]     [3/10] https://panlasangpinoy.com/chicken-sotanghon-soup-with-patola/
+2026-03-17 23:52:24,246 [INFO]     Nutrition scraped: P:23.0g  F:24.0g  C:23.0g  Na:335.0mg  Fiber:1.0g
+2026-03-17 23:52:24,248 [INFO]       OK - 'Chicken Sotanghon Soup with Patola' | Nonemins | Protein: 23.0g
+2026-03-17 23:52:25,748 [INFO]     [4/10] https://panlasangpinoy.com/marry-me-chicken-pasta/
+2026-03-17 23:52:26,258 [INFO]     Nutrition scraped: P:29.0g  F:31.0g  C:67.0g  Na:1004.0mg  Fiber:4.0g
+2026-03-17 23:52:26,260 [INFO]       OK - 'Marry Me Chicken Pasta' | Nonemins | Protein: 29.0g
+2026-03-17 23:52:27,761 [INFO]     [5/10] https://panlasangpinoy.com/salted-egg-chicken/
+2026-03-17 23:52:28,289 [INFO]     Nutrition scraped: P:33.0g  F:170.0g  C:31.0g  Na:242.0mg  Fiber:1.0g
+2026-03-17 23:52:28,290 [INFO]       OK - 'Salted Egg Chicken' | Nonemins | Protein: 33.0g
+2026-03-17 23:52:29,791 [INFO]     [6/10] https://panlasangpinoy.com/creamy-pininyahang-manok/
+2026-03-17 23:52:30,342 [INFO]     Nutrition scraped: P:46.0g  F:109.0g  C:33.0g  Na:199.0mg  Fiber:4.0g
+2026-03-17 23:52:30,343 [INFO]       OK - 'Creamy Pininyahang Manok' | Nonemins | Protein: 46.0g
+2026-03-17 23:52:31,844 [INFO]     [7/10] https://panlasangpinoy.com/chicken-pesto-pasta/
+2026-03-17 23:52:32,403 [INFO]     Nutrition scraped: P:47.0g  F:61.0g  C:70.0g  Na:709.0mg  Fiber:5.0g
+2026-03-17 23:52:32,404 [INFO]       OK - 'Creamy Chicken Pesto Pasta' | Nonemins | Protein: 47.0g
+2026-03-17 23:52:33,905 [INFO]     [8/10] https://panlasangpinoy.com/pocherong-manok/
+2026-03-17 23:52:34,422 [INFO]     Nutrition scraped: P:254.0g  F:377.0g  C:283.0g  Na:1790.0mg  Fiber:95.0g
+2026-03-17 23:52:34,423 [INFO]       OK - 'Pocherong Manok' | Nonemins | Protein: 254.0g
+2026-03-17 23:52:35,924 [INFO]     [9/10] https://panlasangpinoy.com/taiwanese-popcorn-chicken/
+2026-03-17 23:52:36,385 [INFO]     Nutrition scraped: P:154.0g  F:1048.0g  C:128.0g  Na:7866.0mg  Fiber:3.0g
+2026-03-17 23:52:36,386 [INFO]       OK - 'Taiwanese Popcorn Chicken' | Nonemins | Protein: 154.0g
+2026-03-17 23:52:37,887 [INFO]     [10/10] https://panlasangpinoy.com/korean-fried-chicken/
+2026-03-17 23:52:38,443 [INFO]     Nutrition scraped: P:260.0g  F:1027.0g  C:161.0g  Na:3745.0mg  Fiber:3.0g
+2026-03-17 23:52:38,445 [INFO]       OK - 'Korean Fried Chicken' | Nonemins | Protein: 260.0g
+2026-03-17 23:52:39,946 [INFO] 
+  [Pork] https://panlasangpinoy.com/categories/recipes/pork-recipes/
+2026-03-17 23:52:40,368 [INFO]     [1/10] https://panlasangpinoy.com/spicy-pork-ribs-adobo/
+2026-03-17 23:52:40,825 [INFO]     Nutrition scraped: P:32.0g  F:53.0g  C:11.0g  Na:2309.0mg  Fiber:1.0g
+2026-03-17 23:52:40,826 [INFO]       OK - 'Spicy Pork Ribs Adobo' | Nonemins | Protein: 32.0g
+2026-03-17 23:52:42,327 [INFO]     [2/10] https://panlasangpinoy.com/honey-garlic-pork-chops/
+2026-03-17 23:52:42,835 [INFO]     Nutrition scraped: P:38.0g  F:25.0g  C:26.0g  Na:980.0mg  Fiber:1.0g
+2026-03-17 23:52:42,836 [INFO]       OK - 'Honey Garlic Pork Chops' | Nonemins | Protein: 38.0g
+2026-03-17 23:52:44,337 [INFO]     [3/10] https://panlasangpinoy.com/pata-humba-braised-pork-hocks/
+2026-03-17 23:52:44,840 [INFO]     Nutrition scraped: P:100.0g  F:89.0g  C:39.0g  Na:1962.0mg  Fiber:2.0g
+2026-03-17 23:52:44,841 [INFO]       OK - 'Pata Humba (Braised Pork Hocks)' | Nonemins | Protein: 100.0g
+2026-03-17 23:52:46,341 [INFO]     [4/10] https://panlasangpinoy.com/fried-pork-belly-liempo/
+2026-03-17 23:52:46,872 [INFO]     Nutrition scraped: P:27.0g  F:167.0g  C:19.0g  Na:210.0mg  Fiber:1.0g
+2026-03-17 23:52:46,874 [INFO]       OK - 'Fried Pork Belly Liempo' | Nonemins | Protein: 27.0g
+2026-03-17 23:52:48,374 [INFO]     [5/10] https://panlasangpinoy.com/adobong-isaw-ng-baboy-tumbong-recipe/
+2026-03-17 23:52:48,823 [INFO]     Nutrition scraped: P:59.0g  F:27.0g  C:8.0g  Na:6022.0mg  Fiber:1.0g
+2026-03-17 23:52:48,824 [INFO]       OK - 'Adobong Isaw ng Baboy (Tumbong Recipe)' | Nonemins | Protein: 59.0g
+2026-03-17 23:52:50,325 [INFO]     [6/10] https://panlasangpinoy.com/cpa-chicken-pork-adobo/
+2026-03-17 23:52:50,804 [INFO]     Nutrition scraped: P:40.0g  F:104.0g  C:6.0g  Na:1356.0mg  Fiber:1.0g
+2026-03-17 23:52:50,805 [INFO]       OK - 'CPA (Chicken Pork Adobo)' | Nonemins | Protein: 40.0g
+2026-03-17 23:52:52,306 [INFO]     [7/10] https://panlasangpinoy.com/pork-pata-in-monggo-with-sotanghon/
+2026-03-17 23:52:52,748 [INFO]     Nutrition scraped: P:463.0g  F:360.0g  C:251.0g  Na:4708.0mg  Fiber:59.0g
+2026-03-17 23:52:52,749 [INFO]       OK - 'Pork Hock and Mung Beans with Vermicelli (Ginisang Monggo with Pata at Sotanghon)' | Nonemins | Protein: 463.0g
+2026-03-17 23:52:54,250 [INFO]     [8/10] https://panlasangpinoy.com/pork-ribs-caldereta/
+2026-03-17 23:52:54,774 [INFO]     Nutrition scraped: P:178.0g  F:260.0g  C:54.0g  Na:6717.0mg  Fiber:14.0g
+2026-03-17 23:52:54,775 [INFO]       OK - 'Pork Ribs Caldereta' | Nonemins | Protein: 178.0g
+2026-03-17 23:52:56,276 [INFO]     [9/10] https://panlasangpinoy.com/cooking-lechon-kawali-fried-pork-filipino-recipe/
+2026-03-17 23:52:56,732 [INFO]     Nutrition scraped: P:128.0g  F:1618.0g  C:7.0g  Na:509.0mg  Fiber:3.0g
+2026-03-17 23:52:56,733 [INFO]       OK - 'How to Fry Pork Belly (Lechon Kawali)' | Nonemins | Protein: 128.0g
+2026-03-17 23:52:58,234 [INFO]     [10/10] https://panlasangpinoy.com/kinamatisang-baboy/
+2026-03-17 23:52:58,677 [INFO]     Nutrition scraped: P:25.0g  F:132.0g  C:12.0g  Na:1161.0mg  Fiber:4.0g
+2026-03-17 23:52:58,679 [INFO]       OK - 'Kinamatisang Baboy' | Nonemins | Protein: 25.0g
+2026-03-17 23:53:00,180 [INFO] 
+  [Beef] https://panlasangpinoy.com/categories/recipes/beef-recipes/
+2026-03-17 23:53:00,574 [INFO]     [1/10] https://panlasangpinoy.com/garlic-pepper-beef-in-mushroom-gravy/
+2026-03-17 23:53:01,054 [INFO]     Nutrition scraped: P:38.0g  F:24.0g  C:12.0g  Na:1180.0mg  Fiber:2.0g
+2026-03-17 23:53:01,055 [INFO]       OK - 'Garlic Pepper Beef in Mushroom Gravy' | Nonemins | Protein: 38.0g
+2026-03-17 23:53:02,557 [INFO]     [2/10] https://panlasangpinoy.com/caldereta/
+2026-03-17 23:53:03,127 [INFO]     Nutrition scraped: P:469.0g  F:895.0g  C:112.0g  Na:12072.0mg  Fiber:31.0g
+2026-03-17 23:53:03,129 [INFO]       OK - 'Caldereta' | Nonemins | Protein: 469.0g
+2026-03-17 23:53:04,629 [INFO]     [3/10] https://panlasangpinoy.com/retiro-beef-pares-with-chicharon-bulaklak/
+2026-03-17 23:53:05,123 [INFO]     Nutrition scraped: P:117.0g  F:248.0g  C:114.0g  Na:7128.0mg  Fiber:2.0g
+2026-03-17 23:53:05,125 [INFO]       OK - 'Retiro Beef Pares with Chicharon Bulaklak' | Nonemins | Protein: 117.0g
+2026-03-17 23:53:06,625 [INFO]     [4/10] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 23:53:07,153 [INFO]     Nutrition scraped: P:31.0g  F:19.0g  C:22.0g  Na:1176.0mg  Fiber:6.0g
+2026-03-17 23:53:07,155 [INFO]       OK - 'Beef Chop Suey' | Nonemins | Protein: 31.0g
+2026-03-17 23:53:08,655 [INFO]     [5/10] https://panlasangpinoy.com/batangas-kaldereta/
+2026-03-17 23:53:09,143 [INFO]     Nutrition scraped: P:297.0g  F:211.0g  C:63.0g  Na:7460.0mg  Fiber:4.0g
+2026-03-17 23:53:09,145 [INFO]       OK - 'Batangas Kaldereta' | Nonemins | Protein: 297.0g
+2026-03-17 23:53:10,645 [INFO]     [6/10] https://panlasangpinoy.com/beef-empanadas-recipe/
+2026-03-17 23:53:11,134 [INFO]     Nutrition scraped: P:32.0g  F:245.0g  C:101.0g  Na:1077.0mg  Fiber:5.0g
+2026-03-17 23:53:11,135 [INFO]       OK - 'Beef Empanadas Recipe' | Nonemins | Protein: 32.0g
+2026-03-17 23:53:12,636 [INFO]     [7/10] https://panlasangpinoy.com/japanese-curry-recipe-battleship-curry/
+2026-03-17 23:53:13,149 [INFO]     Nutrition scraped: P:34.0g  F:47.0g  C:19.0g  Na:612.0mg  Fiber:3.0g
+2026-03-17 23:53:13,151 [INFO]       OK - 'Japanese Curry Recipe (Battleship Curry)' | Nonemins | Protein: 34.0g
+2026-03-17 23:53:14,652 [INFO]     [8/10] https://panlasangpinoy.com/creamy-beef-with-mushroom/
+2026-03-17 23:53:15,135 [INFO]     Nutrition scraped: P:51.0g  F:20.0g  C:8.0g  Na:240.0mg  Fiber:1.0g
+2026-03-17 23:53:15,138 [INFO]       OK - 'Creamy Beef with Mushroom' | Nonemins | Protein: 51.0g
+2026-03-17 23:53:16,638 [INFO]     [9/10] https://panlasangpinoy.com/better-beef-nilaga/
+2026-03-17 23:53:17,131 [INFO]     Nutrition scraped: P:73.0g  F:47.0g  C:29.0g  Na:649.0mg  Fiber:7.0g
+2026-03-17 23:53:17,132 [INFO]       OK - 'Better Beef Nilaga' | Nonemins | Protein: 73.0g
+2026-03-17 23:53:18,633 [INFO]     [10/10] https://panlasangpinoy.com/kare-kare-buntot-ng-baka/
+2026-03-17 23:53:19,167 [INFO]     Nutrition scraped: P:131.0g  F:75.0g  C:38.0g  Na:1302.0mg  Fiber:12.0g
+2026-03-17 23:53:19,168 [INFO]       OK - 'Kare Kare Buntot ng Baka' | Nonemins | Protein: 131.0g
+2026-03-17 23:53:20,669 [INFO] 
+  [Noodles] https://panlasangpinoy.com/categories/recipes/noodle-recipes/
+2026-03-17 23:53:21,058 [INFO]     [1/10] https://panlasangpinoy.com/curry-noodles/
+2026-03-17 23:53:21,523 [INFO]     Nutrition scraped: P:19.0g  F:37.0g  C:30.0g  Na:963.0mg  Fiber:6.0g
+2026-03-17 23:53:21,524 [INFO]       OK - 'Curry Noodles' | Nonemins | Protein: 19.0g
+2026-03-17 23:53:23,025 [INFO]     [2/10] https://panlasangpinoy.com/pancit-recipe/
+2026-03-17 23:53:23,551 [INFO]     Nutrition scraped: P:34.0g  F:60.0g  C:92.0g  Na:1313.0mg  Fiber:8.0g
+2026-03-17 23:53:23,552 [INFO]       OK - 'Pancit Recipe' | Nonemins | Protein: 34.0g
+2026-03-17 23:53:25,053 [INFO]     [3/10] https://panlasangpinoy.com/filipino-pancit/
+2026-03-17 23:53:25,523 [INFO]     Nutrition scraped: P:73.0g  F:170.0g  C:268.0g  Na:7299.0mg  Fiber:33.0g
+2026-03-17 23:53:25,524 [INFO]       OK - 'Filipino Pancit Recipe' | Nonemins | Protein: 73.0g
+2026-03-17 23:53:27,025 [INFO]     [4/10] https://panlasangpinoy.com/sotanghon-overload/
+2026-03-17 23:53:27,473 [INFO]     Nutrition scraped: P:28.0g  F:52.0g  C:38.0g  Na:846.0mg  Fiber:4.0g
+2026-03-17 23:53:27,474 [INFO]       OK - 'Sotanghon Overload' | Nonemins | Protein: 28.0g
+2026-03-17 23:53:28,975 [INFO]     [5/10] https://panlasangpinoy.com/batchoy-tagalog/
+2026-03-17 23:53:29,443 [INFO]     Nutrition scraped: P:206.0g  F:78.0g  C:109.0g  Na:770.0mg  Fiber:10.0g
+2026-03-17 23:53:29,444 [INFO]       OK - 'Batchoy Tagalog' | Nonemins | Protein: 206.0g
+2026-03-17 23:53:30,946 [INFO]     [6/10] https://panlasangpinoy.com/sotanghon-and-egg-noodle-soup/
+2026-03-17 23:53:31,424 [INFO]     Nutrition scraped: P:40.0g  F:65.0g  C:167.0g  Na:1909.0mg  Fiber:11.0g
+2026-03-17 23:53:31,425 [INFO]       OK - 'Sotanghon And Egg Noodle Soup' | Nonemins | Protein: 40.0g
+2026-03-17 23:53:32,926 [INFO]     [7/10] https://panlasangpinoy.com/mie-goreng/
+2026-03-17 23:53:33,433 [INFO]     Nutrition scraped: P:56.0g  F:80.0g  C:85.0g  Na:4863.0mg  Fiber:7.0g
+2026-03-17 23:53:33,435 [INFO]       OK - 'Mie Goreng' | Nonemins | Protein: 56.0g
+2026-03-17 23:53:34,936 [INFO]     [8/10] https://panlasangpinoy.com/crispy-pancit-canton-noodles-recipe/
+2026-03-17 23:53:35,458 [INFO]     Nutrition scraped: P:62.0g  F:479.0g  C:207.0g  Na:7132.0mg  Fiber:19.0g
+2026-03-17 23:53:35,460 [INFO]       OK - 'Crispy Pancit Canton Noodles Recipe' | Nonemins | Protein: 62.0g
+2026-03-17 23:53:36,961 [INFO]     [9/10] https://panlasangpinoy.com/crispy-palabok/
+2026-03-17 23:53:37,452 [INFO]     Nutrition scraped: P:17.0g  F:164.0g  C:63.0g  Na:464.0mg  Fiber:2.0g
+2026-03-17 23:53:37,453 [INFO]       OK - 'Crispy Palabok' | Nonemins | Protein: 17.0g
+2026-03-17 23:53:38,954 [INFO]     [10/10] https://panlasangpinoy.com/panlasang-pinoy-special-pancit-canton/
+2026-03-17 23:53:39,605 [INFO]     Nutrition scraped: P:26.0g  F:35.0g  C:85.0g  Na:837.0mg  Fiber:6.0g
+2026-03-17 23:53:39,607 [INFO]       OK - 'Panlasang Pinoy Special Pancit Canton' | Nonemins | Protein: 26.0g
+2026-03-17 23:53:41,108 [INFO] 
+  [Rice] https://panlasangpinoy.com/categories/recipes/rice-recipes/
+2026-03-17 23:53:41,485 [INFO]     [1/10] https://panlasangpinoy.com/shrimp-fried-rice-with-sausage-vietnamese-fried-rice-recipe/
+2026-03-17 23:53:41,953 [INFO]     Nutrition scraped: P:19.0g  F:13.0g  C:157.0g  Na:583.0mg  Fiber:5.0g
+2026-03-17 23:53:41,955 [INFO]       OK - 'Shrimp Fried Rice with Sausage (Vietnamese Fried Rice Recipe)' | Nonemins | Protein: 19.0g
+2026-03-17 23:53:43,456 [INFO]     [2/10] https://panlasangpinoy.com/bbq-chicken-with-java-rice/
+2026-03-17 23:53:43,929 [INFO]     Nutrition scraped: P:138.0g  F:167.0g  C:388.0g  Na:9831.0mg  Fiber:11.0g
+2026-03-17 23:53:43,930 [INFO]       OK - 'BBQ Chicken with Java Rice' | Nonemins | Protein: 138.0g
+2026-03-17 23:53:45,431 [INFO]     [3/10] https://panlasangpinoy.com/egg-fried-rice/
+2026-03-17 23:53:45,996 [INFO]     Nutrition scraped: P:13.0g  F:22.0g  C:57.0g  Na:1299.0mg  Fiber:5.0g
+2026-03-17 23:53:45,997 [INFO]       OK - 'Egg Fried Rice' | Nonemins | Protein: 13.0g
+2026-03-17 23:53:47,498 [INFO]     [4/10] https://panlasangpinoy.com/chicken-fried-rice-recipe/
+2026-03-17 23:53:47,995 [INFO]     Nutrition scraped: P:26.0g  F:20.0g  C:63.0g  Na:1323.0mg  Fiber:5.0g
+2026-03-17 23:53:47,996 [INFO]       OK - 'Chicken Fried Rice Recipe' | Nonemins | Protein: 26.0g
+2026-03-17 23:53:49,497 [INFO]     [5/10] https://panlasangpinoy.com/pinoy-breakfast-omelet-and-bacon-garlic-fried-rice/
+2026-03-17 23:53:49,997 [INFO]     Nutrition scraped: P:87.0g  F:177.0g  C:210.0g  Na:3232.0mg  Fiber:8.0g
+2026-03-17 23:53:49,998 [INFO]       OK - 'Pinoy Breakfast Omelet and Bacon Garlic Fried Rice' | Nonemins | Protein: 87.0g
+2026-03-17 23:53:51,499 [INFO]     [6/10] https://panlasangpinoy.com/ginataang-mais-at-malagkit-sweet-corn/
+2026-03-17 23:53:51,945 [INFO]     Nutrition scraped: P:10.0g  F:67.0g  C:63.0g  Na:22.0mg  Fiber:4.0g
+2026-03-17 23:53:51,946 [INFO]       OK - 'Ginataang Mais at Malagkit (Sweet Corn and Glutinous Rice Porridge)' | Nonemins | Protein: 10.0g
+2026-03-17 23:53:53,447 [INFO]     [7/10] https://panlasangpinoy.com/pineapple-fried-rice/
+2026-03-17 23:53:53,987 [INFO]     Nutrition scraped: P:107.0g  F:165.0g  C:238.0g  Na:5976.0mg  Fiber:20.0g
+2026-03-17 23:53:53,988 [INFO]       OK - 'Pineapple Fried Rice' | Nonemins | Protein: 107.0g
+2026-03-17 23:53:55,489 [INFO]     [8/10] https://panlasangpinoy.com/breakfast-burrito/
+2026-03-17 23:53:56,116 [INFO]     Nutrition scraped: P:28.0g  F:25.0g  C:48.0g  Na:544.0mg  Fiber:3.0g
+2026-03-17 23:53:56,118 [INFO]       OK - 'Breakfast Burrito' | Nonemins | Protein: 28.0g
+2026-03-17 23:53:57,618 [INFO]     [9/10] https://panlasangpinoy.com/tocino-fried-rice-recipe/
+2026-03-17 23:53:58,191 [INFO]     Nutrition scraped: P:23.0g  F:35.0g  C:63.0g  Na:1061.0mg  Fiber:5.0g
+2026-03-17 23:53:58,192 [INFO]       OK - 'Tocino Fried Rice Recipe' | Nonemins | Protein: 23.0g
+2026-03-17 23:53:59,693 [INFO]     [10/10] https://panlasangpinoy.com/sisig-paella/
+2026-03-17 23:54:00,162 [INFO]     Nutrition scraped: P:14.0g  F:67.0g  C:57.0g  Na:674.0mg  Fiber:2.0g
+2026-03-17 23:54:00,163 [INFO]       OK - 'Sisig Paella' | Nonemins | Protein: 14.0g
+2026-03-17 23:54:01,664 [INFO] 
+  [Seafood] https://panlasangpinoy.com/categories/recipes/fish-recipes-recipes/
+2026-03-17 23:54:02,110 [INFO]     [1/10] https://panlasangpinoy.com/air-fryer-tilapia/
+2026-03-17 23:54:02,684 [INFO]     Nutrition scraped: P:1.0g  F:4.0g  C:2.0g  Na:584.0mg  Fiber:1.0g
+2026-03-17 23:54:02,686 [INFO]       OK - 'Air Fryer Tilapia' | Nonemins | Protein: 1.0g
+2026-03-17 23:54:04,187 [INFO]     [2/10] https://panlasangpinoy.com/ginataang-bangus/
+2026-03-17 23:54:04,881 [INFO]     Nutrition scraped: P:34.0g  F:72.0g  C:36.0g  Na:228.0mg  Fiber:6.0g
+2026-03-17 23:54:04,883 [INFO]       OK - 'Ginataang Bangus' | Nonemins | Protein: 34.0g
+2026-03-17 23:54:06,384 [INFO]     [3/10] https://panlasangpinoy.com/fish-pochero-filipino-fish-and-vegetable-stew/
+2026-03-17 23:54:06,925 [INFO]     Nutrition scraped: P:19.0g  F:68.0g  C:59.0g  Na:1480.0mg  Fiber:19.0g
+2026-03-17 23:54:06,926 [INFO]       OK - 'Fish Pochero (Filipino Fish and Vegetable Stew)' | Nonemins | Protein: 19.0g
+2026-03-17 23:54:08,427 [INFO]     [4/10] https://panlasangpinoy.com/tulingan-bistek-braised-bullet-tuna-in-soy-sauce-and-onion/
+2026-03-17 23:54:08,972 [INFO]     Nutrition scraped: P:49.0g  F:18.0g  C:4.0g  Na:1742.0mg  Fiber:0.5g
+2026-03-17 23:54:08,974 [INFO]       OK - 'Tulingan Bistek (Braised Bullet Tuna in Soy Sauce and Onion)' | Nonemins | Protein: 49.0g
+2026-03-17 23:54:10,475 [INFO]     [5/10] https://panlasangpinoy.com/sarciado/
+2026-03-17 23:54:11,753 [INFO]     Nutrition scraped: P:7.0g  F:88.0g  C:9.0g  Na:76.0mg  Fiber:1.0g
+2026-03-17 23:54:11,756 [INFO]       OK - 'Sarciado' | Nonemins | Protein: 7.0g
+2026-03-17 23:54:13,257 [INFO]     [6/10] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 23:54:13,685 [INFO]     Nutrition scraped: P:6.0g  F:65.0g  C:19.0g  Na:948.0mg  Fiber:6.0g
+2026-03-17 23:54:13,686 [INFO]       OK - 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | Nonemins | Protein: 6.0g
+2026-03-17 23:54:15,187 [INFO]     [7/10] https://panlasangpinoy.com/sinigang-na-sardinas/
+2026-03-17 23:54:15,745 [INFO]     Nutrition scraped: P:297.0g  F:151.0g  C:141.0g  Na:3964.0mg  Fiber:49.0g
+2026-03-17 23:54:15,747 [INFO]       OK - 'Sinigang na Sardinas' | Nonemins | Protein: 297.0g
+2026-03-17 23:54:17,248 [INFO]     [8/10] https://panlasangpinoy.com/kusido-recipe/
+2026-03-17 23:54:17,708 [INFO]     Nutrition scraped: P:46.0g  F:4.0g  C:4.0g  Na:134.0mg  Fiber:1.0g
+2026-03-17 23:54:17,709 [INFO]       OK - 'Kusido Recipe' | Nonemins | Protein: 46.0g
+2026-03-17 23:54:19,210 [INFO]     [9/10] https://panlasangpinoy.com/bangus-bicol-express-recipe/
+2026-03-17 23:54:19,850 [INFO]     Nutrition scraped: P:61.0g  F:69.0g  C:22.0g  Na:2444.0mg  Fiber:2.0g
+2026-03-17 23:54:19,851 [INFO]       OK - 'Bangus Bicol Express' | Nonemins | Protein: 61.0g
+2026-03-17 23:54:21,352 [INFO]     [10/10] https://panlasangpinoy.com/fish-stew-paksiw-na-isda-sa-gata/
+2026-03-17 23:54:21,824 [INFO]     Nutrition scraped: P:385.0g  F:539.0g  C:90.0g  Na:22842.0mg  Fiber:31.0g
+2026-03-17 23:54:21,826 [INFO]       OK - 'Fish Stew (Paksiw na Isda sa Gata)' | Nonemins | Protein: 385.0g
+2026-03-17 23:54:23,327 [INFO] 
+  [Vegetable] https://panlasangpinoy.com/categories/recipes/vegetable-recipes/
+2026-03-17 23:54:24,753 [INFO]     [1/10] https://panlasangpinoy.com/asian-cucumber-salad/
+2026-03-17 23:54:25,269 [INFO]     Nutrition scraped: P:2.0g  F:3.0g  C:11.0g  Na:1089.0mg  Fiber:1.0g
+2026-03-17 23:54:25,270 [INFO]       OK - 'Asian Cucumber Salad' | Nonemins | Protein: 2.0g
+2026-03-17 23:54:26,771 [INFO]     [2/10] https://panlasangpinoy.com/shrimp-and-broccoli-stir-fry/
+2026-03-17 23:54:27,238 [INFO]     Nutrition scraped: P:22.0g  F:5.0g  C:14.0g  Na:1145.0mg  Fiber:3.0g
+2026-03-17 23:54:27,240 [INFO]       OK - 'Shrimp and Broccoli Stir Fry' | Nonemins | Protein: 22.0g
+2026-03-17 23:54:28,741 [INFO]     [3/10] https://panlasangpinoy.com/chop-suey-recipe/
+2026-03-17 23:54:29,249 [INFO]     Nutrition scraped: P:20.0g  F:13.0g  C:37.0g  Na:442.0mg  Fiber:8.0g
+2026-03-17 23:54:29,251 [INFO]       OK - 'Chop Suey Recipe' | Nonemins | Protein: 20.0g
+2026-03-17 23:54:30,751 [INFO]     [4/10] https://panlasangpinoy.com/ginisang-sitaw-with-bell-pepper/
+2026-03-17 23:54:31,298 [INFO]     Nutrition scraped: P:10.0g  F:21.0g  C:30.0g  Na:616.0mg  Fiber:9.0g
+2026-03-17 23:54:31,299 [INFO]       OK - 'Ginisang Sitaw with Bell Pepper' | Nonemins | Protein: 10.0g
+2026-03-17 23:54:32,800 [INFO]     [5/10] https://panlasangpinoy.com/ginisang-monggo-with-kalabasa/
+2026-03-17 23:54:33,304 [INFO]     Nutrition scraped: P:23.0g  F:10.0g  C:60.0g  Na:828.0mg  Fiber:13.0g
+2026-03-17 23:54:33,305 [INFO]       OK - 'Ginisang Monggo with Kalabasa' | Nonemins | Protein: 23.0g
+2026-03-17 23:54:34,806 [INFO]     [6/10] https://panlasangpinoy.com/stuffed-eggplant-relyenong-talong-recipe/
+2026-03-17 23:54:35,277 [INFO]     Nutrition scraped: P:68.0g  F:144.0g  C:41.0g  Na:2403.0mg  Fiber:11.0g
+2026-03-17 23:54:35,278 [INFO]       OK - 'Stuffed Eggplant with Ground Chicken (Relyenong Talong Recipe)' | Nonemins | Protein: 68.0g
+2026-03-17 23:54:36,779 [INFO]     [7/10] https://panlasangpinoy.com/oven-roasted-asparagus/
+2026-03-17 23:54:37,304 [INFO]     Nutrition scraped: P:16.0g  F:29.0g  C:45.0g  Na:56.0mg  Fiber:11.0g
+2026-03-17 23:54:37,305 [INFO]       OK - 'Oven Roasted Asparagus Recipe' | Nonemins | Protein: 16.0g
+2026-03-17 23:54:38,806 [INFO]     [8/10] https://panlasangpinoy.com/pork-pata-in-monggo-with-sotanghon/
+2026-03-17 23:54:39,394 [INFO]     Nutrition scraped: P:463.0g  F:360.0g  C:251.0g  Na:4708.0mg  Fiber:59.0g
+2026-03-17 23:54:39,396 [INFO]       OK - 'Pork Hock and Mung Beans with Vermicelli (Ginisang Monggo with Pata at Sotanghon)' | Nonemins | Protein: 463.0g
+2026-03-17 23:54:40,897 [INFO]     [9/10] https://panlasangpinoy.com/beef-chop-suey/
+2026-03-17 23:54:41,383 [INFO]     Nutrition scraped: P:31.0g  F:19.0g  C:22.0g  Na:1176.0mg  Fiber:6.0g
+2026-03-17 23:54:41,384 [INFO]       OK - 'Beef Chop Suey' | Nonemins | Protein: 31.0g
+2026-03-17 23:54:42,885 [INFO]     [10/10] https://panlasangpinoy.com/sarciadong-pechay/
+2026-03-17 23:54:43,354 [INFO]     Nutrition scraped: P:18.0g  F:14.0g  C:27.0g  Na:598.0mg  Fiber:10.0g
+2026-03-17 23:54:43,355 [INFO]       OK - 'Sarciadong Pechay' | Nonemins | Protein: 18.0g
+2026-03-17 23:54:44,856 [INFO] 
+  [Ginataan] https://panlasangpinoy.com/categories/recipes/ginataan-recipes/
+2026-03-17 23:54:45,244 [INFO]     [1/10] https://panlasangpinoy.com/creamy-coconut-milk-fish-stew-ginataang-isda-with-eggplant-and-bok-choy/
+2026-03-17 23:54:45,694 [INFO]     Nutrition scraped: P:6.0g  F:65.0g  C:19.0g  Na:948.0mg  Fiber:6.0g
+2026-03-17 23:54:45,696 [INFO]       OK - 'Creamy Coconut Milk Fish Stew (Ginataang Isda with Eggplant and Bok Choy)' | Nonemins | Protein: 6.0g
+2026-03-17 23:54:47,197 [INFO]     [2/10] https://panlasangpinoy.com/ginataang-kalabasa/
+2026-03-17 23:54:47,673 [INFO]     Nutrition scraped: P:149.0g  F:513.0g  C:283.0g  Na:1548.0mg  Fiber:72.0g
+2026-03-17 23:54:47,674 [INFO]       OK - 'Ginataang Kalabasa' | Nonemins | Protein: 149.0g
+2026-03-17 23:54:49,175 [INFO]     [3/10] https://panlasangpinoy.com/chicken-gizzard-ginataan/
+2026-03-17 23:54:49,679 [INFO]     Nutrition scraped: P:67.0g  F:46.0g  C:9.0g  Na:530.0mg  Fiber:1.0g
+2026-03-17 23:54:49,680 [INFO]       OK - 'Chicken Gizzard Ginataan' | Nonemins | Protein: 67.0g
+2026-03-17 23:54:51,181 [INFO]     [4/10] https://panlasangpinoy.com/fish-in-coconut-milk-with-pineapple-filipino-fish-stew/
+2026-03-17 23:54:51,706 [INFO]     Nutrition scraped: P:4.0g  F:117.0g  C:38.0g  Na:2350.0mg  Fiber:6.0g
+2026-03-17 23:54:51,708 [INFO]       OK - 'Fish in Coconut Milk with Pineapple (Filipino Fish Stew)' | Nonemins | Protein: 4.0g
+2026-03-17 23:54:53,209 [INFO]     [5/10] https://panlasangpinoy.com/chicken-gising-gising/
+2026-03-17 23:54:53,683 [INFO]     Nutrition scraped: P:53.0g  F:50.0g  C:21.0g  Na:325.0mg  Fiber:1.0g
+2026-03-17 23:54:53,684 [INFO]       OK - 'Chicken Gising-gising' | Nonemins | Protein: 53.0g
+2026-03-17 23:54:55,185 [INFO]     [6/10] https://panlasangpinoy.com/utan-nga-langka/
+2026-03-17 23:54:55,695 [INFO]     Nutrition scraped: P:14.0g  F:34.0g  C:48.0g  Na:196.0mg  Fiber:3.0g
+2026-03-17 23:54:55,696 [INFO]       OK - 'Utan nga Langka' | Nonemins | Protein: 14.0g
+2026-03-17 23:54:57,197 [INFO]     [7/10] https://panlasangpinoy.com/chicken-gizzard-bicol-express/
+2026-03-17 23:54:57,661 [INFO]     Nutrition scraped: P:45.0g  F:18.0g  C:54.0g  Na:370.0mg  Fiber:1.0g
+2026-03-17 23:54:57,663 [INFO]       OK - 'Chicken Gizzard Bicol Express' | Nonemins | Protein: 45.0g
+2026-03-17 23:54:59,163 [INFO]     [8/10] https://panlasangpinoy.com/ginataang-hipon-sitaw-at-kalabasa/
+2026-03-17 23:54:59,801 [INFO]     Nutrition scraped: P:13.0g  F:36.0g  C:19.0g  Na:283.0mg  Fiber:1.0g
+2026-03-17 23:54:59,803 [INFO]       OK - 'Ginataang Hipon Sitaw at Kalabasa' | Nonemins | Protein: 13.0g
+2026-03-17 23:55:01,303 [INFO]     [9/10] https://panlasangpinoy.com/pininyahang-baboy-sa-gata-recipe-pineapple-pork-with-coconut-milk/
+2026-03-17 23:55:01,815 [INFO]     Nutrition scraped: P:30.0g  F:185.0g  C:11.0g  Na:123.0mg  Fiber:2.0g
+2026-03-17 23:55:01,816 [INFO]       OK - 'Pininyahang Baboy sa Gata Recipe (Pineapple Pork with Coconut Milk)' | Nonemins | Protein: 30.0g
+2026-03-17 23:55:03,317 [INFO]     [10/10] https://panlasangpinoy.com/bicol-express-gising-gising-recipe/
+2026-03-17 23:55:03,845 [INFO]     Nutrition scraped: P:27.0g  F:113.0g  C:14.0g  Na:772.0mg  Fiber:2.0g
+2026-03-17 23:55:03,846 [INFO]       OK - 'Bicol Express Gising-gising Recipe' | Nonemins | Protein: 27.0g
+2026-03-17 23:55:05,347 [INFO] 
+Extract complete - 100 raw records.
+
+2026-03-17 23:55:05,348 [INFO] =======================================================
+2026-03-17 23:55:05,348 [INFO] PHASE 2 - TRANSFORM: Cleaning & enriching data...
+2026-03-17 23:55:05,349 [INFO] =======================================================
+2026-03-17 23:55:05,367 [INFO]   Raw records: 100
+2026-03-17 23:55:05,391 [INFO]   After dedup: 92 (removed 8 duplicates)
+2026-03-17 23:55:05,407 [INFO]   Filled 92 missing prep times with median/default (45 mins)
+2026-03-17 23:55:05,410 [INFO]   After quality filter: 92 (removed 0 junk rows)
+2026-03-17 23:55:05,430 [INFO] 
+  Final clean records: 92
+
+2026-03-17 23:55:05,432 [INFO] =======================================================
+2026-03-17 23:55:05,432 [INFO] PHASE 3 - LOAD: Writing to warehouse...
+2026-03-17 23:55:05,432 [INFO] =======================================================
+2026-03-17 23:55:05,441 [INFO]   CSV saved -> filipino_recipes_clean.csv
+2026-03-17 23:55:05,538 [INFO]   SQLite warehouse updated -> filipino_food_warehouse.db
+2026-03-17 23:55:05,539 [INFO] 
+  SUCCESS - 92 recipes loaded.
+
+2026-03-17 23:55:05,539 [INFO] ETL PIPELINE COMPLETE in 208.22s
